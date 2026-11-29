@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:29:50Z",
+  "updated_at": "2026-11-29T07:29:15Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -1092,7 +1092,15 @@
         "kanttekening": "Controleer afzonderlijke arbeidsmarkt- of vacaturegegevens voordat je conclusies trekt over personeelsbehoeften in de landbouw."
       },
       "ai_version": 2,
-      "ai_status": "geanalyseerd"
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 12,
+        "motivatie": "De cijfers zijn actueel en concreet, maar gaan over landbouwproductiewaarde en zeggen niets over vacatures of personeelsvraag. Er is geen sterke Go4Jobs-invalshoek zonder aanvullen",
+        "basis": "geanalyseerde brontekst",
+        "platform": "geen",
+        "platformreden": "Zonder gegevens over werkgelegenheid of vacatures biedt dit artikel geen zinvolle basis voor eigen Go4Jobs-content."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1143,7 +1151,7 @@
     "live-sector-2aa68eb68cbdb": "2026-11-28T07:29:50Z",
     "live-sector-1ba5561944b04": "2026-11-28T07:29:50Z"
   },
-  "new_count": 3,
-  "content_score_backfill_ran": false,
-  "platform_backfill_ran": false
+  "new_count": 0,
+  "content_score_backfill_ran": true,
+  "platform_backfill_ran": true
 }
