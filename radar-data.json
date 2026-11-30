@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:29:15Z",
+  "updated_at": "2026-11-30T07:51:44Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -216,40 +216,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "geen",
         "platformreden": "Zonder bewijs dat de trends ook Vlaamse werkgevers buiten IT raken, levert eigen Go4Jobs-content weinig relevante waarde op."
-      }
-    },
-    {
-      "id": "live-sector-5b668dd6692e7",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "27/10/2026",
-      "sort": 20261027,
-      "source": "VDAB",
-      "title": "Succesvolle Job- en Opleidingsbeurs brengt honderden werkzoekenden en werkgevers samen in Oostende",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOE1IOVV2ZFpYU3lnaVFJTlA3ZHd2Rm1obHJWcHQteUNFdjE1Y1RFcU44ZTRHRnVkekxyWGhXNDNHbFFSTzgwbzNsaTVESXVIb0FhWnFPS3pNaDZRNWJuQTlmVHpfSnVpNllFZy0xZ3ViT3c2Z0xlUTJnZnkxQTR4QW5rVThfcmtQczlEUmZSaTZKZFBzZ2tYUVIwX2VaRnMyWE93bTZEV3FTVkk?oc=5",
-      "topic": "Succesvolle Job- en Opleidingsbeurs brengt honderden werkzoekenden en werkgevers samen in Oostende",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "ai_analysis": {
-        "samenvatting": "De vijfde Job- en Opleidingsbeurs in Oostende bracht 964 bezoekers en 39 werkgevers samen. Bezoekers konden vacatures ontdekken, solliciteren en informatie over opleidingen en begeleiding krijgen.",
-        "betekenis": "De beurs omvatte ook productie en bood werkgevers rechtstreeks contact met werkzoekenden. Volgens het artikel vonden er sollicitatiegesprekken en vervolgafspraken plaats.",
-        "marketingactie": "Neem contact op met VDAB en het Economisch Huis Oostende om te vragen of Go4Jobs met vacatures in productie of logistiek kan deelnemen aan een volgende editie.",
-        "kanttekening": "Controleer of er een volgende editie gepland is en of Go4Jobs er als uitzendbedrijf kan deelnemen."
-      },
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/west-vlaanderen/succesvolle-job-en-opleidingsbeurs-brengt-honderden",
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score_version": 2,
-      "content_score": {
-        "score": 58,
-        "motivatie": "Lokale beurs met productieaanbod en rechtstreeks contact tussen werkgevers en werkzoekenden biedt een concrete Go4Jobs-invalshoek. De volgende editie en deelnamekansen zijn nog onz",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Geschikt om werkgeverscontact en mogelijke deelname aan een volgende editie te bespreken; check eerst of die editie gepland is."
       }
     },
     {
@@ -1101,6 +1067,40 @@
         "platformreden": "Zonder gegevens over werkgelegenheid of vacatures biedt dit artikel geen zinvolle basis voor eigen Go4Jobs-content."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-066c2fd71f900",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "24/11/2026",
+      "sort": 20261124,
+      "source": "Randstad",
+      "title": "heb ik als uitzendkracht recht op een eindejaarspremie?",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlBDUE1yQWQybG1aZzZNYWFQX3VobFdKNjdsa3NFM3FISm9Zbkh2dFdSM2ZZaUp2engyc3pBSk5zNWEwQVp6TEF4dEFvZVk0My1JVEo4VkFyUW1McG1OYnNmVzMtR3lqYjlQemdYbEVFZkpiRk15dEVXcVpDaldnTl9hZmRzT0xjT0tJVUxOSEx5aFlQZW5PZm5EcGJGX0k?oc=5",
+      "topic": "heb ik als uitzendkracht recht op een eindejaarspremie?",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-30T07:51:44Z",
+      "article_url": "https://www.randstad.be/carriere/carrieretips/heb-ik-als-uitzendkracht-recht-een-eindejaarspremie/",
+      "ai_analysis": {
+        "samenvatting": "Uitzendkrachten komen volgens het artikel in aanmerking voor een eindejaarspremie na minstens 65 werkdagen of 494 uren in de referteperiode van 1 juli 2025 tot 30 juni 2026. De premie bedraagt 8,33% van het brutoloon uit die periode.",
+        "betekenis": "De voorwaarden en referteperiode geven Go4Jobs concrete informatie om uitzendkrachten te informeren over hun mogelijke recht op de premie. Het artikel vermeldt ook dat het Sociaal Fonds begin december het premiedocument verstuurt.",
+        "marketingactie": "Plaats een korte FAQ op de Go4Jobs-website met de drempel van 65 dagen of 494 uren en de referteperiode, met de verwijzing naar het Sociaal Fonds voor persoonlijke vragen.",
+        "kanttekening": "Controleer de drempels, referteperiode en verzenddata bij het Sociaal Fonds voor publicatie; de informatie in het artikel kan wijzigen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 86,
+        "motivatie": "Zeer relevant voor uitzendkrachten en concreet bruikbaar: drempels, referteperiode en premiebedrag. De informatie is tijdsgevoelig en moet vóór publicatie worden gecontroleerd.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "blog",
+        "platformreden": "Een korte FAQ beantwoordt een concrete zoekvraag; vermeld duidelijk dat drempels en data jaarlijks kunnen wijzigen."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1149,9 +1149,10 @@
     "live-sector-0097bdc3e7b60": "2026-11-26T07:38:31Z",
     "live-sector-6ea5527f31117": "2026-11-28T07:29:50Z",
     "live-sector-2aa68eb68cbdb": "2026-11-28T07:29:50Z",
-    "live-sector-1ba5561944b04": "2026-11-28T07:29:50Z"
+    "live-sector-1ba5561944b04": "2026-11-28T07:29:50Z",
+    "live-concurrent-066c2fd71f900": "2026-11-30T07:51:44Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
