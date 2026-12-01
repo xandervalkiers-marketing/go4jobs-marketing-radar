@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:51:44Z",
+  "updated_at": "2026-12-01T08:42:08Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 4,
   "baseline": {
@@ -182,74 +182,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een visuele post met geverifieerde vacatures en startdata spreekt kandidaten aan die snel werk zoeken."
-      }
-    },
-    {
-      "id": "live-concurrent-d481cad09d00e",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "29/10/2026",
-      "sort": 20261029,
-      "source": "Randstad",
-      "title": "86% van de werkgevers wereldwijd breiden hun IT-team uit.",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUxPM3pFZWpSbzhOZmY0eUJEdFMybGJPanJvTFQwS203cFpZdDRyVmpQcWRNWFk0Z0pRM0NvejJXa0NZcDlRWU5jdW1FUGdKWmUwUUtoWXdZaWZodlAtMVRRMS0wQ1oxWFB5Z0VoTmlWR0RHeDFvem9YZ3k0MC02dE81NnVlUVBWLUNJTlh3?oc=5",
-      "topic": "86% van de werkgevers wereldwijd breiden hun IT-team uit.",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "ai_analysis": {
-        "samenvatting": "Volgens een internationale Randstad-studie breidt 86% van de werkgevers hun IT-team uit. De vraag naar AI-vaardigheden is in een jaar meer dan vervijfvoudigd; 63% zet flexibel talent in om tekorten op te vangen.",
-        "betekenis": "De cijfers gaan over IT- en AI-talent wereldwijd. Ze tonen geen directe vraag of beleidswijziging bij Vlaamse productiebedrijven, logistieke werkgevers of kmo’s aan.",
-        "marketingactie": "Geen directe Go4Jobs-actie: het artikel biedt onvoldoende concrete aanknopingspunten voor de focus op productie, logistiek en lokale kmo’s.",
-        "kanttekening": "Controleer de oorspronkelijke studie en of de bevindingen ook gelden voor Vlaamse werkgevers buiten de IT-sector."
-      },
-      "article_url": "https://www.randstad.be/over-ons/nieuws/86-werkgevers-wereldwijd-breiden-hun-it-team/",
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score_version": 2,
-      "content_score": {
-        "score": 15,
-        "motivatie": "De cijfers gaan over IT- en AI-talent wereldwijd en bieden weinig bruikbare aanknopingspunten voor Vlaamse kandidaten, productie, logistiek of lokale kmo’s.",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Zonder bewijs dat de trends ook Vlaamse werkgevers buiten IT raken, levert eigen Go4Jobs-content weinig relevante waarde op."
-      }
-    },
-    {
-      "id": "live-concurrent-72cedc63fb526",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "27/10/2026",
-      "sort": 20261027,
-      "source": "Randstad",
-      "title": "is het tijd voor een nieuwe job?",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxNlR4WkEwMk1FNHA0cFdNNEZkTjNtZGlpQ2dqMHZTakNGLUVodTA0M1lQOXQxOTRsdnctMUJOVkYzTmVNSjFaenRjX1ZQNEIzLWtlMzU5WTFwX2x0ZUFSY3JsNTMwRTA0M1BEaVlnQVVTdUxPNTFGemx3?oc=5",
-      "topic": "is het tijd voor een nieuwe job?",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "ai_analysis": {
-        "samenvatting": "Het artikel noemt zes signalen om een jobwissel te overwegen, zoals aanhoudende verveling, gebrek aan waardering en stress die ook buiten het werk speelt. Het raadt aan eerst na te denken over gewenste loopbaanstappen.",
-        "betekenis": "De zes signalen bieden Go4Jobs een concreet vertrekpunt om werknemers te helpen hun jobbehoeften te verwoorden. Het artikel stelt onder meer voor om bij langdurige verveling eerst meer verantwoordelijkheid, uitdagingen of opleiding te bespreken.",
-        "marketingactie": "Maak een korte socialmediacarrousel met de zes signalen uit het artikel en sluit af met een uitnodiging om het Go4Jobs-jobaanbod te bekijken.",
-        "kanttekening": "Controleer vóór publicatie welke vacatures in het Go4Jobs-aanbod passen bij de boodschap; de signalen zijn geen diagnose of bewijs dat iemand van job moet veranderen."
-      },
-      "article_url": "https://www.randstad.be/carriere/carrieretips/het-tijd-een-nieuwe-job/",
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score_version": 2,
-      "content_score": {
-        "score": 72,
-        "motivatie": "Herkenbaar en bruikbaar voor kandidaten: de zes signalen geven houvast om jobbehoeften te verwoorden. Het onderwerp is wel vrij algemeen en tijdloos; een carrousel kan het concreet",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een korte carrousel met herkenbare signalen past bij kandidaten op Facebook en Instagram; koppel de afsluitende vacatureverwijzing aan passend aanbod."
       }
     },
     {
@@ -453,40 +385,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "Een korte post voor lokale kmo’s kan het verschil tussen hoofdkantoor en werkelijke werkplek helder maken, met Statbels cijfer en de nodige nuance."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-1c1e6c66d000e",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "27/10/2026",
-      "sort": 20261027,
-      "source": "Randstad",
-      "title": "Tijd om een nieuwe job te zoeken: 6 signalen",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxNlR4WkEwMk1FNHA0cFdNNEZkTjNtZGlpQ2dqMHZTakNGLUVodTA0M1lQOXQxOTRsdnctMUJOVkYzTmVNSjFaenRjX1ZQNEIzLWtlMzU5WTFwX2x0ZUFSY3JsNTMwRTA0M1BEaVlnQVVTdUxPNTFGemx3?oc=5",
-      "topic": "Tijd om een nieuwe job te zoeken: 6 signalen",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-12T07:33:46Z",
-      "article_url": "https://www.randstad.be/carriere/carrieretips/het-tijd-een-nieuwe-job/",
-      "ai_analysis": {
-        "samenvatting": "Het artikel noemt zes signalen om een jobwissel te overwegen, zoals aanhoudende verveling, gebrek aan waardering en weinig doorgroeikansen. Bij verveling van 6 tot 12 maanden raadt het eerst een gesprek met de manager aan.",
-        "betekenis": "De genoemde signalen bieden een concreet haakje om werknemers te laten nadenken over hun job. Het artikel zegt niet dat ze meteen moeten vertrekken: bij aanhoudende verveling stelt het eerst een gesprek met de manager voor.",
-        "marketingactie": "Maak een korte post met de zes signalen en nodig lezers uit Go4Jobs-vacatures te bekijken als ze een nieuwe job overwegen.",
-        "kanttekening": "Controleer vóór publicatie of er passende vacatures zijn; het artikel vermeldt geen specifieke sectoren of Go4Jobs-vacatures."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 67,
-        "motivatie": "Herkenbare en concrete invalshoek voor kandidaten, met de nuance dat een gesprek met de manager eerst kan helpen. De signalen zijn bruikbaar maar algemeen en niet tijdsgebonden; co",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Zes herkenbare signalen lenen zich voor een visuele carousel voor kandidaten, met een uitnodiging om passende Go4Jobs-vacatures te bekijken."
       },
       "content_score_version": 2
     },
@@ -865,40 +763,6 @@
       "ai_version": 2
     },
     {
-      "id": "live-sector-c5be5750f634d",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "29/10/2026",
-      "sort": 20261029,
-      "source": "Statbel",
-      "title": "Waar werken de Belgen eigenlijk? Een nieuwe blik op 1,43 miljoen vestigingen - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNDV4YndCYUREX1ByN1A4VTItRVFhSjJJS2xES1lGRnJYS09UUnlWZlJsSHJBVnBwbjhfMUhWOTdkdUFKU3lYdzc3b29Pa1ZmZlUyS1k0U1NUd1NCWWRrb1VaX2FTNmlHTGtYMVM1clJUSGJERW14bTRlbnR4U2Zka1ZHNVVWMWlicXgxOWk3ZUZ5ajBFdkRWN1RqdlRpd3YwN1Q1bnhQeWJYSHcy?oc=5",
-      "topic": "Waar werken de Belgen eigenlijk? Een nieuwe blik op 1,43 miljoen vestigingen - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-21T07:25:13Z",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/waar-werken-de-belgen-eigenlijk-een-nieuwe-blik-op-143-miljoen-vestigingen",
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 34,
-        "motivatie": "De spreiding van 1,43 miljoen vestigingen kan relevant zijn voor werkgevers en lokale arbeidsmarktinzichten. Zonder artikelinhoud is de bruikbaarheid voorlopig moeilijk te beoordel",
-        "basis": "alleen kop",
-        "platform": "linkedin",
-        "platformreden": "LinkedIn past bij mogelijke arbeidsmarktinzichten voor werkgevers, maar de kop alleen biedt nog geen concrete cijfers of invalshoek."
-      },
-      "content_score_version": 2,
-      "ai_analysis": {
-        "samenvatting": "Statbel brengt voor 2015-2024 werkgelegenheid in kaart per vestiging, de plek waar mensen effectief werken. Van de vestigingen in economisch actieve ondernemingen in het vierde kwartaal van 2024 had 20% werknemers.",
-        "betekenis": "Voor Go4Jobs toont dit waarom regionale werving beter aansluit bij de locatie van de werkplek dan bij het hoofdkantoor. Uitzendwerk en vervoer en opslag behoren tot de vier sectoren die samen 64% van de verschuiving in regionale werkgelegenheid verklaren.",
-        "marketingactie": "Maak een korte LinkedIn-post voor lokale werkgevers: leg uit dat Statbel banen koppelt aan de vestiging waar ze worden uitgeoefend, en vermeld dat uitzendwerk en vervoer en opslag mee de regionale verdeling beïnvloeden.",
-        "kanttekening": "Statbel noemt de cijfers experimenteel; methoden kunnen nog wijzigen. Gemeentelijke resultaten zijn categorieën, geen exacte cijfers."
-      },
-      "ai_version": 2
-    },
-    {
       "id": "live-sector-bdce29a65ddc8",
       "category": "sector",
       "kind": "Werk & economie",
@@ -1101,6 +965,118 @@
         "platformreden": "Een korte FAQ beantwoordt een concrete zoekvraag; vermeld duidelijk dat drempels en data jaarlijks kunnen wijzigen."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-a7d555b7d1169",
+      "category": "sector",
+      "kind": "Arbeidsmarkt",
+      "date": "30/11/2026",
+      "sort": 20261130,
+      "source": "VDAB",
+      "title": "Jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden",
+      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTB5dWp6R3ZfdEF2WjlPYmJQZVFkeUo2MGp5WVhUUncxQVItMjZORHV1eHBuUmZ0bVFneFpkckxpSG5MZ191MGxqcGo4RHRVcUFzeHoxTnl4YUNLWTFkeHYwNm5GUzZ6NVRXUHlLNXFMRDdPMlF0OVBNcjdCdmxtWG9nSWtHT21vdGhERHI5aEloLVVaN0w0ZjJYQTVtblItRjhYNTkzS2g0T2NsYVlNQi1TR00tM2x6aHc?oc=5",
+      "topic": "Jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-01T08:42:08Z",
+      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/oost-vlaanderen/jobbeurs-gent-wil-medewerkers-plasman-benteler-en-brose-nieuwe",
+      "ai_analysis": {
+        "samenvatting": "VDAB en partners organiseren op 5 december 2026 in Wondelgem een jobbeurs voor getroffen automotive medewerkers, met 30 werkgevers uit de regio. De beurs richt zich op circa 450 profielen, waaronder productiearbeiders en logistieke medewerkers.",
+        "betekenis": "Volgens het artikel kunnen ervaring met ploegenarbeid, kwaliteitsnormen en geautomatiseerde productie ook bruikbaar zijn in de logistiek. Dat maakt logistieke vacatures van Go4Jobs mogelijk relevant voor deze doelgroep.",
+        "marketingactie": "Maak een gericht overzicht van passende logistieke vacatures en vraag VDAB of dat met de beursdeelnemers gedeeld kan worden.",
+        "kanttekening": "Controleer of de vacatures aansluiten bij de profielen en of VDAB ze wil delen; de beurs is volzet voor deelnemende werkgevers."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 78,
+        "motivatie": "Sterke lokale match: de beurs richt zich op productie- en logistieke profielen, en overdraagbare ervaring kan aansluiten bij Go4Jobs-vacatures. Maak de content pas concreet na cont",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Gerichte Facebook- of Instagram-post kan passende logistieke vacatures tonen aan kandidaten; stem delen eerst af met VDAB."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-1f7292d9f4920",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "30/11/2026",
+      "sort": 20261130,
+      "source": "Randstad",
+      "title": "jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObGNXNG8waUlaRW9tTHhteHFKUzF5ckpscTUyN2hNVFJBZXVqS3Znb1QySDNUVkVvVXkyblFkZUlyTi15b2hpMlQ5YndRQ0J1Z01HS1RhSXZCNUJvaVl4NndRQlNXajhBeE53N3RFYThfZlV5RVZTVl9QczN5UVNrWEFMLVBBelZkQnlqdDdmZ3VIdmNiVlpyYzRNdm4tZmNPLXMxRHdqMFNjc0lTVXNkVmh3UlVFR0FL?oc=5",
+      "topic": "jobbeurs in Gent wil medewerkers Plasman, Benteler en Brose nieuwe jobkansen bieden.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-01T08:42:08Z",
+      "article_url": "https://www.randstad.be/over-ons/nieuws/jobbeurs-gent-wil-medewerkers-plasman-benteler-brose-nieuwe-jobkansen-bieden/",
+      "ai_analysis": {
+        "samenvatting": "VDAB en partners organiseerden in Wondelgem een jobbeurs voor getroffen medewerkers van Plasman, Benteler en Brose. Dertig werkgevers stelden vacatures voor; ook ex-medewerkers van SNOP Automotive Gent waren welkom.",
+        "betekenis": "De beurs richtte zich op circa 450 profielen, waaronder productiearbeiders en logistieke medewerkers. Het artikel wijst ook op kansen buiten automotive en op bij- of omscholing.",
+        "marketingactie": "Maak een gerichte oproep aan getroffen automotive-medewerkers in Gent om hun ervaring met Go4Jobs te bespreken en samen passende productie- of logistieke functies te verkennen.",
+        "kanttekening": "Controleer het jaartal en of de jobbeurs al heeft plaatsgevonden; de bron vermeldt geen jaar of actuele vacatures."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd"
+    },
+    {
+      "id": "live-sector-38e30305a6920",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "25/11/2026",
+      "sort": 20261125,
+      "source": "Statbel",
+      "title": "Werknemers - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tTndkRGhETVVSNGFJS1JqdUh6NU5QdUppVUgzZ2FEbHJWOG9LSDNuU2oyenEtYkI1bEUxalF2azJLamJZN0x6X01vR2Z6QWtTQlBNZmJCY2xsalNVZ05kNHdVZ015S2wtTlBPd3pseWFnQllXNGNNMlVBR3o?oc=5",
+      "topic": "Werknemers - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-09T10:23:11Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/werknemers",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal van 2026 daalde de werknemersindex in de industrie met 1,4% tegenover een jaar eerder. In de bouw steeg die met 0,9%; de cijfers zijn voorlopig.",
+        "betekenis": "De werknemersindex beweegt verschillend in industrie en bouw. Dit toont geen rechtstreeks aantal vacatures of lokale vraag aan.",
+        "marketingactie": "Maak een korte LinkedIn-post voor productie- en bouwklanten met de twee indexveranderingen, en vermeld duidelijk dat het om voorlopige cijfers gaat.",
+        "kanttekening": "Controleer de definitieve cijfers bij Statbel; de gepubliceerde cijfers voor het derde kwartaal van 2026 zijn voorlopig."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd"
+    },
+    {
+      "id": "live-sector-50c5c582cd982",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "18/11/2026",
+      "sort": 20261118,
+      "source": "Statbel",
+      "title": "Productie in de bouwnijverheid - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkxiMVNTSHY5TDJsa2R2NmhCWVFyaWVvdDhGTVlEam1obVExSlZpTDJKT2txUWdjU0dLaVlOUWMxUk9ZbzVTNlV1bFYzOXZmcGZ6ckpDdEQ5MS0yblZSWkFXdGRIZkMxa1VlZndwUzRJSmxWVmpra1lXN3Z2V193Ujg2b0V5TFNkUjMzNFlzeWhEYXBDckxQNmp3?oc=5",
+      "topic": "Productie in de bouwnijverheid - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-01T08:42:08Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/productie-de-bouwnijverheid",
+      "ai_analysis": {
+        "samenvatting": "De seizoensgezuiverde productie-index in de bouwnijverheid daalde in september 2026 met 0,6% tegenover augustus. De werkdaggezuiverde index steeg 0,5% tegenover september 2025; de cijfers zijn voorlopig.",
+        "betekenis": "De cijfers gaan over productie in de bouwnijverheid, niet over vacatures of personeelsvraag. Ze tonen daarom geen directe wervingsbehoefte aan voor Go4Jobs.",
+        "marketingactie": "Geen directe actie: het artikel bevat geen concreet aanknopingspunt voor Go4Jobs’ focus op productie, logistiek en lokale kmo’s.",
+        "kanttekening": "Controleer of de voorlopige septembercijfers worden herzien; de huidige waarden zijn nog niet definitief."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd"
     }
   ],
   "first_seen_ids": {
@@ -1150,9 +1126,12 @@
     "live-sector-6ea5527f31117": "2026-11-28T07:29:50Z",
     "live-sector-2aa68eb68cbdb": "2026-11-28T07:29:50Z",
     "live-sector-1ba5561944b04": "2026-11-28T07:29:50Z",
-    "live-concurrent-066c2fd71f900": "2026-11-30T07:51:44Z"
+    "live-concurrent-066c2fd71f900": "2026-11-30T07:51:44Z",
+    "live-sector-a7d555b7d1169": "2026-12-01T08:42:08Z",
+    "live-concurrent-1f7292d9f4920": "2026-12-01T08:42:08Z",
+    "live-sector-50c5c582cd982": "2026-12-01T08:42:08Z"
   },
-  "new_count": 1,
-  "content_score_backfill_ran": true,
-  "platform_backfill_ran": true
+  "new_count": 3,
+  "content_score_backfill_ran": false,
+  "platform_backfill_ran": false
 }
