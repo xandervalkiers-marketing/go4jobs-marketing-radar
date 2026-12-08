@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:52:05Z",
+  "updated_at": "2026-12-08T07:37:27Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -627,40 +627,6 @@
       "ai_version": 2
     },
     {
-      "id": "live-sector-328b2f1568a1d",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "04/11/2026",
-      "sort": 20261104,
-      "source": "Statbel",
-      "title": "Loonmassa - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ld0k5cHZoT2pCa2dmM25leTJUcEZWZFpTUEFFdGpQSmFtelRJSjM4dlFUVWE5NzdxUk0zTTBKZWhZdGphZkd2NE9FM2NFSlZKdk9vZ2tMZWc1LTNHX25UU0NLTklHSnNQc2Q1Y1N4TXRvNl8xV0NVblhMOA?oc=5",
-      "topic": "Loonmassa - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-21T07:25:13Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/loonmassa",
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 16,
-        "motivatie": "Loonmassa raakt aan de arbeidsmarkt, maar de kop bevat geen cijfers, periode of bevindingen. Daardoor is de relevantie voor Vlaamse kandidaten en kmo’s lastig te bepalen.",
-        "basis": "alleen kop",
-        "platform": "geen",
-        "platformreden": "Zonder cijfers of concrete bevindingen biedt de kop geen stevige basis voor eigen content."
-      },
-      "content_score_version": 2,
-      "ai_analysis": {
-        "samenvatting": "De loonmassa-index in de industrie bedroeg 123,27 in het tweede kwartaal van 2026, een stijging van 1,3% tegenover hetzelfde kwartaal in 2025. De cijfers zijn voorlopig.",
-        "betekenis": "De totale vergoeding in cash of natura voor werknemers op de loonlijst in de industrie nam toe. Dit cijfer zegt op zich niets over de evolutie van individuele lonen of het aantal werknemers.",
-        "marketingactie": "Maak een korte LinkedIn-post voor industriële werkgevers met de stijging van 1,3% en vermeld duidelijk dat het om een voorlopige index van de totale loonmassa gaat.",
-        "kanttekening": "Controleer of Statbel de voorlopige cijfers intussen heeft herzien voor je ze publiceert."
-      },
-      "ai_version": 2
-    },
-    {
       "id": "live-sector-bdce29a65ddc8",
       "category": "sector",
       "kind": "Werk & economie",
@@ -1067,6 +1033,40 @@
         "platformreden": "De daling en groei van vrij ingeschreven werkzoekenden bieden een marktinzicht voor werkgevers en HR, met een concrete lokale test als invalshoek."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-8b11c9eaa5270",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "04/12/2026",
+      "sort": 20261204,
+      "source": "Randstad",
+      "title": "een flexijobber aanwerven: win-win",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXpreDU2UlRMWXZTZDc0RlZaRDg2cU11amNqUG54cmViOXFxQXQ3TGJFTVZMZVFGZVZjd0xES2dNa0FGdzlSa0tMUlk3cFRLa0xERFJqYVhlMVVQNkx4NDRTTElQb0dqTmJpQkluVnNhRk44NFVRaVlTdDkxWHhHc2xCMmZSWkhYTU9OeWc3ZmNHZmp1X1ZxbTlSVTB6UQ?oc=5",
+      "topic": "een flexijobber aanwerven: win-win",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-08T07:37:27Z",
+      "article_url": "https://www.randstad.be/workforce360/flexibility-labour-market/een-flexijobber-aanwerven-win-win/",
+      "ai_analysis": {
+        "samenvatting": "Het artikel stelt dat flexijobs vanaf 1 juli 2026 uitbreiden naar bijna alle sectoren, met een opt-outmogelijkheid per sector. Het noemt daarnaast een werkgeversbijdrage van 28% en inzet bij piekperiodes.",
+        "betekenis": "De uitbreiding kan extra flexibele inzet mogelijk maken, maar sectoren kunnen flexijobs weigeren. Voor Go4Jobs is de sectorale opt-out dus bepalend voor wat klanten kunnen inzetten.",
+        "marketingactie": "Maak een korte klantennota over de aangekondigde uitbreiding en vermeld per sector pas mogelijkheden nadat de opt-outstatus is gecontroleerd.",
+        "kanttekening": "Controleer de ingangsdatum en actuele sectorregels: de tekst wisselt tussen toekomstige en reeds geldende formuleringen over 1 juli 2026."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 77,
+        "motivatie": "Relevante, concrete werkgeversinformatie over flexibele inzet en sectorale opt-outs. De aangekondigde datum en actuele regels moeten eerst worden gecontroleerd.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte klantennota over inzetbaarheid per sector sluit aan bij werkgevers en HR; benoem de datum pas na verificatie."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1122,9 +1122,10 @@
     "live-sector-50c5c582cd982": "2026-12-01T08:42:08Z",
     "live-sector-17eb36a8afc0b": "2026-12-02T08:43:41Z",
     "live-sector-68d696720a168": "2026-12-04T07:41:42Z",
-    "live-concurrent-81734fc770570": "2026-12-04T07:41:42Z"
+    "live-concurrent-81734fc770570": "2026-12-04T07:41:42Z",
+    "live-concurrent-8b11c9eaa5270": "2026-12-08T07:37:27Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
