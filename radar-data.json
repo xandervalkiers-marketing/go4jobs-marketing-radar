@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:37:27Z",
+  "updated_at": "2026-12-09T21:04:52Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -215,40 +215,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "De vacaturechecklist biedt werkgevers en HR een concrete aanleiding om inclusiever aanwerven te bespreken."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-217cce6fde5c3",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "04/11/2026",
-      "sort": 20261104,
-      "source": "Statbel",
-      "title": "Loonmassa - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ld0k5cHZoT2pCa2dmM25leTJUcEZWZFpTUEFFdGpQSmFtelRJSjM4dlFUVWE5NzdxUk0zTTBKZWhZdGphZkd2NE9FM2NFSlZKdk9vZ2tMZWc1LTNHX25UU0NLTklHSnNQc2Q1Y1N4TXRvNl8xV0NVblhMOA?oc=5",
-      "topic": "Loonmassa - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-11T07:29:10Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/loonmassa",
-      "ai_analysis": {
-        "samenvatting": "In het tweede kwartaal van 2026 steeg de seizoensgecorrigeerde loonmassa-index in de industrie met 1,3% tegenover hetzelfde kwartaal in 2025. De cijfers zijn voorlopig.",
-        "betekenis": "De stijging betreft de totale loonmassa, niet het loon per werknemer. Ze geeft dus geen uitsluitsel over individuele loonverhogingen.",
-        "marketingactie": "Maak een korte LinkedIn-post over de stijging van 1,3% in de industrie en vermeld duidelijk dat dit de totale loonmassa betreft en dat de cijfers voorlopig zijn.",
-        "kanttekening": "Controleer de publicatiedatum en of de voorlopige cijfers intussen zijn herzien."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 59,
-        "motivatie": "De stijging in de industrie is relevant voor werkgevers en productie, maar de loonmassa zegt niets over individuele loonstijgingen. De cijfers zijn voorlopig en de publicatiedatum ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een beknopt marktinzicht voor werkgevers en HR, met de nuance dat het om totale loonmassa en voorlopige cijfers gaat."
       },
       "content_score_version": 2
     },
@@ -1123,7 +1089,8 @@
     "live-sector-17eb36a8afc0b": "2026-12-02T08:43:41Z",
     "live-sector-68d696720a168": "2026-12-04T07:41:42Z",
     "live-concurrent-81734fc770570": "2026-12-04T07:41:42Z",
-    "live-concurrent-8b11c9eaa5270": "2026-12-08T07:37:27Z"
+    "live-concurrent-8b11c9eaa5270": "2026-12-08T07:37:27Z",
+    "live-concurrent-a613e7a4dcb1c": "2026-12-09T21:04:52Z"
   },
   "new_count": 1,
   "content_score_backfill_ran": true,
