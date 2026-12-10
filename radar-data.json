@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:04:52Z",
+  "updated_at": "2026-12-10T22:49:28Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -181,40 +181,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "LinkedIn past bij een concrete werkgeversinvalshoek voor lokale kmo’s; verifieer eerst welk statistiekjaar bij de cijfers hoort."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-fec1f4133d8c8",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "04/11/2026",
-      "sort": 20261104,
-      "source": "Start People",
-      "title": "Post | Diversiteit en inclusie op de werkvloer: waar begin je als werkgever? - startpeople.be",
-      "summary": "Nieuw artikel gevonden bij Start People. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2pkQTB0b2ZhLUo0bURvUWk5ZkVHX3hlZ3EwR0VpWW5OSHlXVGxuRnVPNEFhVDlZRkEtb3ZJYWlUcEgtVVlEeGN2UVhIRmJTVGNQZVg0S2Ffc21FNjN6MWF2STl1c3Z2RnFjN2s3NFZFV19YTU1tY0ZfYnpkUnBfekp0azhTSS1Uc0tZbzJieUtZLUtmT0FZeEVmMXlUTkxPVVc5aHdyN214dXR5dUJNdXFENG43ZkxTUG1UZHZWbGxYdG04aEE?oc=5",
-      "topic": "Post | Diversiteit en inclusie op de werkvloer: waar begin je als werkgever? - startpeople.be",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-10T07:25:45Z",
-      "article_url": "https://www.startpeople.be/nl/over-start-people/nieuws/post/diversiteit-en-inclusie-op-de-werkvloer-waar-begin-je-als-werkgever",
-      "ai_analysis": {
-        "samenvatting": "Het artikel geeft vijf stappen voor inclusiever aanwerven, van vacaturevereisten kritisch bekijken tot medewerkers goed onthalen. Het raadt aan essentiële vereisten te onderscheiden van vaardigheden die je via opleiding kunt aanleren.",
-        "betekenis": "Die aanpak kan helpen om kandidaten met een ander parcours niet op voorhand uit te sluiten. Het artikel zegt dat werkgevers zo breder naar talent kunnen kijken.",
-        "marketingactie": "Maak met één klant een vacaturechecklist die per vereiste aangeeft of die essentieel is vanaf dag één of via opleiding kan worden aangeleerd.",
-        "kanttekening": "Controleer met de klant welke vaardigheden en welk taalniveau nodig zijn om de concrete taken goed en veilig uit te voeren."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 78,
-        "motivatie": "Sterke relevantie voor kmo-werkgevers en bruikbare aanpak: een checklist helpt onnodige vacaturevereisten te herkennen. De invalshoek is concreet, al is inclusieve aanwerving op zi",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De vacaturechecklist biedt werkgevers en HR een concrete aanleiding om inclusiever aanwerven te bespreken."
       },
       "content_score_version": 2
     },
@@ -1033,6 +999,40 @@
         "platformreden": "Een korte klantennota over inzetbaarheid per sector sluit aan bij werkgevers en HR; benoem de datum pas na verificatie."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-8cafaccc685c6",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "07/12/2026",
+      "sort": 20261207,
+      "source": "Randstad",
+      "title": "employer branding voor kmo’s: zo concurreer je met grote werkgevers.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU2NWdmppY1lKSGpQNnJRWFJFc1ZtNVdsR1JXeGt3alVlMVpJSEdnTGp6Q3Y1SE14X2pOdWlUY0N1NnRsbEdpUnN0VVhraWdlRFc1UmxaMDh3enZyLVV5Tk9mRjlpRUdhcURZNFk3VU1UWnpGdm5Gbk9LUkJxaXZWWHExb0p5dURrMHRWREZxNzk2R2RiM1FmR25MRkdWUUE?oc=5",
+      "topic": "employer branding voor kmo’s: zo concurreer je met grote werkgevers.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-10T22:49:28Z",
+      "article_url": "https://www.randstad.be/workforce360/employer-branding/kmos-zo-concurreer-je-met-grote-werkgevers/",
+      "ai_analysis": {
+        "samenvatting": "Volgens het artikel kunnen kmo’s zich onderscheiden met korte lijnen, meer verantwoordelijkheid en een authentieke bedrijfscultuur. Die troeven worden geloofwaardiger als ze concreet zichtbaar zijn in vacatures en op sociale media.",
+        "betekenis": "Voor Go4Jobs biedt dit een concrete invalshoek voor vacatures van kmo-klanten: toon hoe medewerkers de korte lijnen of ruimte voor initiatief ervaren. Het artikel benadrukt dat zulke voorbeelden de werkgeverssterktes tastbaar maken.",
+        "marketingactie": "Vraag één medewerker bij een kmo-klant om een korte, echte quote over diens ruimte voor initiatief en verwerk die met toestemming in een vacaturetekst.",
+        "kanttekening": "Controleer of de quote de ervaring van de medewerker correct weergeeft en vraag toestemming voor publicatie."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 76,
+        "motivatie": "Sterke fit voor lokale kmo-klanten en een concrete, toepasbare invalshoek: maak werkgeversvoordelen geloofwaardig met een echte medewerkersquote. De basisinzichten zijn wel vrij al",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een praktische werkgeversinvalshoek voor kmo’s en HR; deel hoe echte medewerkerservaringen werkgeverssterktes geloofwaardig maken."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1090,7 +1090,8 @@
     "live-sector-68d696720a168": "2026-12-04T07:41:42Z",
     "live-concurrent-81734fc770570": "2026-12-04T07:41:42Z",
     "live-concurrent-8b11c9eaa5270": "2026-12-08T07:37:27Z",
-    "live-concurrent-a613e7a4dcb1c": "2026-12-09T21:04:52Z"
+    "live-concurrent-a613e7a4dcb1c": "2026-12-09T21:04:52Z",
+    "live-concurrent-8cafaccc685c6": "2026-12-10T22:49:28Z"
   },
   "new_count": 1,
   "content_score_backfill_ran": true,
