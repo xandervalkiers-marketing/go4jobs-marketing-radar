@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:49:28Z",
+  "updated_at": "2026-12-11T23:34:18Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -525,40 +525,6 @@
       "content_score_version": 2
     },
     {
-      "id": "live-sector-e52d8151d40a4",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "Statbel",
-      "title": "Arbeidskosten - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2tCQndvc1RRSDdfRUp5Q1duV3ZxMzhVUHJtdUUxbDh0cjNsUmJVSWJKelA1a0FVOHFMSldsdjNMcWpmb29YUk1xR0J0c2hobS1vam00bmRrVGl5V0cyRV90Mkx4NjIzWVpSa3ViSDlIUkpMc2N3SnMwN1lJSkZvSUFGYmMwaFprWGw5NldR?oc=5",
-      "topic": "Arbeidskosten - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-21T07:25:13Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/lonen-en-arbeidskosten/arbeidskosten",
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 22,
-        "motivatie": "Arbeidskosten zijn relevant voor werkgevers en kmo’s, maar de kop bevat geen cijfers, datum of concrete inzichten om bruikbare eigen content op te baseren.",
-        "basis": "alleen kop",
-        "platform": "linkedin",
-        "platformreden": "Arbeidskosten sluiten aan bij werkgevers en HR; LinkedIn past bij marktinzichten, zodra de Statbel-cijfers beschikbaar zijn."
-      },
-      "content_score_version": 2,
-      "ai_analysis": {
-        "samenvatting": "Volgens de artikeltekst kostte een werkuur Belgische bedrijven in 2024 gemiddeld €48,61, tegenover €40,50 in 2020. De kosten verschillen volgens sector, bedrijfsgrootte en gewest.",
-        "betekenis": "Voor bedrijven met 10 tot 49 werknemers bedroegen de arbeidskosten gemiddeld €41,80 per gewerkt uur, tegenover €52,20 bij bedrijven met minstens 1.000 werknemers. Dat biedt een concreet benchmarkgegeven voor gesprekken met kmo-klanten.",
-        "marketingactie": "Maak een korte LinkedIn-post met die vergelijking tussen kleine en zeer grote bedrijven, en nodig kmo-werkgevers uit om hun personeelskosten en aanwervingsplannen met Go4Jobs te bespreken.",
-        "kanttekening": "Controleer eerst de Statbel-publicatie: de tekst noemt resultaten voor 2024, maar vermeldt verderop dat 2020 het laatste jaar is."
-      },
-      "ai_version": 2
-    },
-    {
       "id": "live-sector-bdce29a65ddc8",
       "category": "sector",
       "kind": "Werk & economie",
@@ -1033,6 +999,74 @@
         "platformreden": "Een praktische werkgeversinvalshoek voor kmo’s en HR; deel hoe echte medewerkerservaringen werkgeverssterktes geloofwaardig maken."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-d9810037d86f6",
+      "category": "sector",
+      "kind": "Arbeidsmarkt",
+      "date": "11/12/2026",
+      "sort": 20261211,
+      "source": "VDAB",
+      "title": "VDAB leidt Waalse werkzoekenden op voor Limburgse knelpuntberoepen",
+      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamNMTGc2RFAyVGV1TUtEQkZKN21ZZG1tYWlnSDRKUVRMY3hXQ19pVWswdVJWZ3ZudlJBNzBrSXZiVWVmVEFQUFVwU2xzX1U1dXA1MUx4SnVjQnVKWGNWMnh4ZkI2VnRLajhORmVtVktRZWRuTDNUaGxCLUZnRFpIUnJ2aVpuMkxxRTR0VDM0LW5MNDNQa2ZlN0duUG1HMFp5S2dWc1RWWmV4b01tNER3MkRPQmE?oc=5",
+      "topic": "VDAB leidt Waalse werkzoekenden op voor Limburgse knelpuntberoepen",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-11T23:34:18Z",
+      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/limburg/vdab-leidt-waalse-werkzoekenden-op-voor-limburgse-knelpuntberoepen",
+      "ai_analysis": {
+        "samenvatting": "VDAB en Forem willen 2.000 Waalse werkzoekenden opleiden voor Vlaamse knelpuntberoepen. In Limburg rondden de eerste zes kandidaten een zesweekse opleiding tot productieoperator af, inclusief heftruckattest.",
+        "betekenis": "De samenwerking creëert een mogelijke instroom van opgeleide operatoren voor Limburgse werkgevers. Een cursiste vond dankzij het heftruckattest een jaarcontract.",
+        "marketingactie": "Neem contact op met VDAB Limburg om na te gaan of Go4Jobs kandidaten uit deze opleiding kan voorstellen voor openstaande operatorvacatures bij Limburgse klanten.",
+        "kanttekening": "Controleer of afgestudeerde kandidaten beschikbaar zijn, doorverwijzing mogelijk is en hun Nederlands aansluit bij de vereisten van de vacatures."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 82,
+        "motivatie": "Sterke Limburgse link met productie- en operatorvacatures, plus concrete opleiding en heftruckattest. De instroom is nog beperkt: zes afgestudeerden, met beschikbaarheid en taalniv",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De regionale instroom van opgeleide operatoren is een concreet arbeidsmarktinzicht voor Limburgse werkgevers en HR."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-2292a0b91dc12",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "11/12/2026",
+      "sort": 20261211,
+      "source": "Randstad",
+      "title": "sterk naar werk.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tMmFrYWF6ejJOS2xRTmVHM09YNUlzYTN6dXE2NXlrV0NfajRHV1I1cFJIMV92aklhemV4QlVlRXlJZjZ6eTNWYUV4alBrRFNObXZsSGMzZWg4b3RFUkE?oc=5",
+      "topic": "sterk naar werk.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-11T23:34:18Z",
+      "article_url": "https://www.randstad.be/carriere/sterk-naar-werk/",
+      "ai_analysis": {
+        "samenvatting": "Randstad biedt met Sterk naar Werk persoonlijke 1-op-1-begeleiding op maat. Een coach helpt onder meer met solliciteren, passende vacatures en contact met werkgevers.",
+        "betekenis": "De begeleiding vertrekt volgens het artikel vanuit iemands talenten en noden. Kandidaten kunnen Randstad via hun VDAB-contactpersoon kiezen.",
+        "marketingactie": "Geen directe actie: het artikel beschrijft een dienst van Randstad en geeft geen informatie over het aanbod van Go4Jobs.",
+        "kanttekening": "Controleer bij Randstad of de beschreven trajecten en de keuze via VDAB nog actueel zijn."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 32,
+        "motivatie": "Begeleiding naar werk sluit aan bij kandidaten, maar de tekst gaat alleen over Randstad. Zonder Go4Jobs-aanbod of actuele bevestiging is een eigen invalshoek beperkt.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "geen",
+        "platformreden": "De bron beschrijft een dienst van Randstad; zonder eigen aanbod of aanvullende informatie is Go4Jobs-content weinig onderscheidend."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1091,9 +1125,11 @@
     "live-concurrent-81734fc770570": "2026-12-04T07:41:42Z",
     "live-concurrent-8b11c9eaa5270": "2026-12-08T07:37:27Z",
     "live-concurrent-a613e7a4dcb1c": "2026-12-09T21:04:52Z",
-    "live-concurrent-8cafaccc685c6": "2026-12-10T22:49:28Z"
+    "live-concurrent-8cafaccc685c6": "2026-12-10T22:49:28Z",
+    "live-sector-d9810037d86f6": "2026-12-11T23:34:18Z",
+    "live-concurrent-2292a0b91dc12": "2026-12-11T23:34:18Z"
   },
-  "new_count": 1,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
