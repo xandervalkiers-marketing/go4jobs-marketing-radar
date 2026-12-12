@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:34:18Z",
+  "updated_at": "2026-12-12T22:14:30Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -116,40 +116,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-bd5f8b545c31b",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "VDAB",
-      "title": "23% minder werkzoekenden met een uitkeringsaanvraag",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQURxYlI2cUVqSS14TWJ0ZGdTWkx0LTcwWnFnbm0zRERnNjVCYlFRdnB6VHpuczRTenVFSEU2SEhmRFFwcm9oU1Q5WlY4eTMzdXk3MzJFQWpfbS1xNFlWa0s2QVUtaG1kZnByekF5a2RSZElPQktid18tTm1VWC1NRE9fSjhBdzFSTGhrdlJjVW9ZdXlX?oc=5",
-      "topic": "23% minder werkzoekenden met een uitkeringsaanvraag",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "ai_analysis": {
-        "samenvatting": "Eind oktober 2026 telde VDAB 23% minder werkzoekenden met een uitkeringsaanvraag dan een jaar eerder. Het aantal voormalig niet-beroepsactieve werkzoekenden steeg in die periode met 23%.",
-        "betekenis": "De verschuiving tussen deze twee groepen is relevant voor hoe de Vlaamse werkzoekendenpopulatie wordt beschreven. De cijfers tonen niet hoeveel kandidaten beschikbaar zijn voor vacatures bij Go4Jobs.",
-        "marketingactie": "Deel een korte post met beide VDAB-cijfers en verwijs naar Arvastat voor gedetailleerde cijfers per gemeente; suggereer niet dat er daardoor meer kandidaten beschikbaar zijn.",
-        "kanttekening": "Controleer vóór publicatie of de cijfers over oktober 2026 nog actueel zijn. VDAB vermeldt dat einddatums van uitkeringen in Arvastat momentopnames zijn."
-      },
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/23-minder-werkzoekenden-met-een-uitkeringsaanvraag",
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score_version": 2,
-      "content_score": {
-        "score": 52,
-        "motivatie": "De verschuiving in VDAB-cijfers is relevant voor de Vlaamse arbeidsmarkt, maar zegt niets over beschikbare kandidaten voor vacatures. De cijfers bieden een concrete invalshoek, al ",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een korte post met arbeidsmarktcijfers past bij werkgevers en HR; verwijs naar Arvastat voor lokale details."
-      }
-    },
     {
       "id": "live-sector-d2595e6f2e2f3",
       "category": "sector",
@@ -283,40 +249,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "geen",
         "platformreden": "Zonder details uit de podcast is er onvoldoende onderbouwde inhoud voor een eigen Go4Jobs-post."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-d98c371755b7a",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "Statbel",
-      "title": "Met minder dan 3% van de ondernemingen maar meer dan 31% van de werkgelegenheid spelen multinationale groepen een belangrijke rol in België - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPakt5YVdjWGpObUdfS3VBUlBrWlBoak9hcFNyaWZMVG1rWF9ydDhVT0ktcklPOUhLNVFnYzluNnNJNFdhbEtPeDgwRlJ0ZEtsbGhhMUY5bkMtN1VERi1fa2pkYUlwZ1RjUFpXS2FOOHZVOGdRWWFidm1rbHJfM3FVTV9jc1lQVzcyLTYtUFcxdENTX1BjZUdJbU5kOVlzZUNMWkpQNFVzMnZJT3lNQkVPeExFbTBVWHFmVkE?oc=5",
-      "topic": "Met minder dan 3% van de ondernemingen maar meer dan 31% van de werkgelegenheid spelen multinationale groepen een belangrijke rol in België - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-13T07:30:24Z",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/met-minder-dan-3-van-de-ondernemingen-maar-meer-dan-31-van-de-werkgelegenheid-spelen",
-      "ai_analysis": {
-        "samenvatting": "In 2024 telde België 11.110 multinationale groepen: 2,72% van de juridische eenheden, maar goed voor 31,4% van de werkgelegenheid. De industrie was de belangrijkste sector qua werkgelegenheid bij groepen met een Belgisch beslissingshoofd.",
-        "betekenis": "Multinationale groepen hebben een groot aandeel in de Belgische werkgelegenheid. De cijfers tonen niet hoeveel werknemers ze zoeken of welke functies openstaan.",
-        "marketingactie": "Maak een korte LinkedIn-post voor werkgevers en werkzoekenden met het Statbel-cijfer van 31,4% en vermeld dat dit het aandeel in de werkgelegenheid in 2024 is.",
-        "kanttekening": "Controleer vóór publicatie of de Statbel-cijfers nog actueel zijn; het artikel geeft geen informatie over vacatures of aanwervingsplannen."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 57,
-        "motivatie": "Het cijfer biedt een bruikbaar Belgisch arbeidsmarktinzicht en is relevant voor werkgevers en kandidaten. De link met vacatures, uitzendarbeid of concrete functies ontbreekt, waard",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Het Statbel-cijfer past bij een korte arbeidsmarktpost voor werkgevers, mits de cijfers vóór publicatie op actualiteit worden gecontroleerd."
       },
       "content_score_version": 2
     },
@@ -1067,6 +999,74 @@
         "platformreden": "De bron beschrijft een dienst van Randstad; zonder eigen aanbod of aanvullende informatie is Go4Jobs-content weinig onderscheidend."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-ed0c5be9cc374",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "12/12/2026",
+      "sort": 20261212,
+      "source": "Randstad",
+      "title": "Loonbeleid: reward management als strategische troef",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc1J6Y1BZamw3c2hDMWlfZUZJSjlCd1h0ZVBuRXNybnJMR3JiZnVVc2tEYXh6eUFoMzNTaDFUR2x5R2t4M3V1NUlmbU9hekJhdVNGNXowMkZscE9qXzI0aUhGdzFoM1lUNTJIcGlXNDZqdjJVOHA2eTFELUt0UFVtNFVn?oc=5",
+      "topic": "Loonbeleid: reward management als strategische troef",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-12T22:14:30Z",
+      "article_url": "https://www.randstad.be/workforce360/strategic-talent-management/loonbeleid/",
+      "ai_analysis": {
+        "samenvatting": "Een doordacht loonbeleid combineert loon met voordelen, ontwikkelingskansen, flexibiliteit en erkenning. Duidelijke looncriteria en een functiestructuur helpen loonbeslissingen te onderbouwen en verschillen te verklaren.",
+        "betekenis": "Het artikel benadrukt dat transparante looncriteria werkgevers helpen loonverschillen tussen vergelijkbare functies te verklaren. Dat is relevant voor kmo’s die hun loonbeleid afstemmen op veranderende regelgeving rond loontransparantie.",
+        "marketingactie": "Deel met kmo-klanten een korte checklist om looncriteria per functie helder te beschrijven en toe te lichten; baseer die op de transparantie-aanpak uit het artikel.",
+        "kanttekening": "Controleer de actuele regels en toepasselijke sectorale loonbarema’s vóór publicatie; de artikeltekst bevat geen concrete juridische vereisten."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 67,
+        "motivatie": "Relevant voor lokale kmo’s en werkgevers, met een bruikbare invalshoek rond heldere looncriteria. De informatie blijft algemeen en bevat geen concrete juridische vereisten; control",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte checklist over looncriteria sluit aan bij werkgevers en HR; LinkedIn is geschikt om die praktische aanpak te delen."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-316d4ff2e4e01",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Werkgelegenheid en werkloosheid - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmFZZE5id1BBQ2N0OXFCZ0Q0R0RFVGFQSnZPdHQxbndQRnFlOURHeV83QWNyRGdvUDBPWWV4Q3duNS1EQVloUE40N3VnUEVxTVhfN1p6WWJVYVMtWTRnUmlGUHRYT2ZSdl9EU0FDWnZBMWRUMWYxcWdwZmFsOW5ta1FSQl81THhMSUw1b0g4RTdpcU9sclpORw?oc=5",
+      "topic": "Werkgelegenheid en werkloosheid - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-12T22:14:30Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/werkgelegenheid-en-werkloosheid",
+      "ai_analysis": {
+        "samenvatting": "Statbel schat de Belgische werkloosheidsgraad in het derde kwartaal van 2026 op 6,7%, het hoogste niveau sinds begin 2021. Bij 15-24-jarigen stijgt die naar 22,1%; in Vlaanderen stijgt ze van 4,0% naar 4,9%.",
+        "betekenis": "De stijging bij jongeren wijst op meer jonge werkzoekenden, al vermeldt Statbel dat schoolverlaters zich in deze periode vaker op de arbeidsmarkt aanbieden. Dat biedt Go4Jobs een concrete aanleiding om instapmogelijkheden onder hun aandacht te brengen.",
+        "marketingactie": "Maak een korte Vlaamse socialmediapost voor jonge werkzoekenden met concrete instapvacatures uit het actuele aanbod van Go4Jobs.",
+        "kanttekening": "Controleer de publicatiedatum en of er passende vacatures zijn. De cijfers zijn steekproefschattingen; Statbel raadt aan trends over meerdere kwartalen te beoordelen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 68,
+        "motivatie": "De Vlaamse en jongerenwerkloosheidscijfers sluiten aan bij kandidaten en bieden een concrete insteek voor instapvacatures. Publicatiedatum en passend aanbod moeten eerst worden gec",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een korte, visuele post kan jonge werkzoekenden naar concrete instapvacatures leiden, zodra die in het actuele aanbod zijn bevestigd."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1127,7 +1127,9 @@
     "live-concurrent-a613e7a4dcb1c": "2026-12-09T21:04:52Z",
     "live-concurrent-8cafaccc685c6": "2026-12-10T22:49:28Z",
     "live-sector-d9810037d86f6": "2026-12-11T23:34:18Z",
-    "live-concurrent-2292a0b91dc12": "2026-12-11T23:34:18Z"
+    "live-concurrent-2292a0b91dc12": "2026-12-11T23:34:18Z",
+    "live-concurrent-ed0c5be9cc374": "2026-12-12T22:14:30Z",
+    "live-sector-316d4ff2e4e01": "2026-12-12T22:14:30Z"
   },
   "new_count": 2,
   "content_score_backfill_ran": true,
