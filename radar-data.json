@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:41:41Z",
+  "updated_at": "2026-12-15T01:50:06Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -116,40 +116,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-d2595e6f2e2f3",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "05/11/2026",
-      "sort": 20261105,
-      "source": "Statbel",
-      "title": "Arbeidskosten - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2tCQndvc1RRSDdfRUp5Q1duV3ZxMzhVUHJtdUUxbDh0cjNsUmJVSWJKelA1a0FVOHFMSldsdjNMcWpmb29YUk1xR0J0c2hobS1vam00bmRrVGl5V0cyRV90Mkx4NjIzWVpSa3ViSDlIUkpMc2N3SnMwN1lJSkZvSUFGYmMwaFprWGw5NldR?oc=5",
-      "topic": "Arbeidskosten - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-10T07:25:45Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/lonen-en-arbeidskosten/arbeidskosten",
-      "ai_analysis": {
-        "samenvatting": "Statbel meldt een gemiddelde arbeidskost van €48,61 per werkuur in 2024, tegenover €40,50 in 2020. De kosten verschillen volgens sector, bedrijfsgrootte en gewest; de cijfers slaan op ondernemingen met meer dan 10 werknemers.",
-        "betekenis": "Voor lokale kmo’s kunnen de kosten sterk afwijken van het gemiddelde: bedrijven met 10 tot 49 werknemers zitten op €41,80 per uur. Dat cijfer kan helpen om een gesprek over personeelskosten concreet te maken.",
-        "marketingactie": "Maak een korte LinkedIn-post voor lokale kmo’s met het verschil tussen €48,61 gemiddeld en €41,80 bij bedrijven met 10 tot 49 werknemers; vermeld duidelijk de doelgroep en periode.",
-        "kanttekening": "Controleer de publicatieperiode vóór gebruik: de tekst noemt resultaten voor 2024, maar vermeldt ook dat het laatste statistiekjaar 2020 is."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 61,
-        "motivatie": "Concrete cijfers over arbeidskosten zijn relevant voor lokale kmo’s en werkgevers. De vergelijking biedt een bruikbare invalshoek, maar de tegenstrijdige vermelding van het statist",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "LinkedIn past bij een concrete werkgeversinvalshoek voor lokale kmo’s; verifieer eerst welk statistiekjaar bij de cijfers hoort."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-abb469e60311f",
       "category": "sector",
@@ -1067,6 +1033,40 @@
         "platformreden": "Een korte, visuele post kan jonge werkzoekenden naar concrete instapvacatures leiden, zodra die in het actuele aanbod zijn bevestigd."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-e0c26de6979f7",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Demografie van de werkgevers in de profitsector - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHNkVnJGT1dNQ0F1RDlCRkNBcE5WY2tHdkVyb3M0NjdkYlFGaXVKMS1hbGYxRlBTd00wamZIQjhmOUt2cmZTRnc3c1FocGpIRHdnaWQwejZ6OU9hdlc4SFVuN2pzTVZlUWdPdlk1aUhaQXVSQkJaMUNlbzVTYjZoSnk0YTJ6TmJTNFdXajc2d2pFaTI5bzdGeHdZWGZ4VENucHAzS3FOSGd1eDhmSHNvZGJWRVdJLXNkYS1KNHd3?oc=5",
+      "topic": "Demografie van de werkgevers in de profitsector - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-15T01:50:06Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/ondernemingen/demografie-van-ondernemingen/demografie-van-de-werkgevers-de-profitsector",
+      "ai_analysis": {
+        "samenvatting": "In 2024 telde de industrie en marktdiensten 201.480 werkgevers met minstens één werknemer. Er kwamen 7.354 nieuwe werkgevers bij; samen stelden zij 23.829 personen tewerk.",
+        "betekenis": "De cijfers tonen dat nieuwe werkgevers in deze afgebakende sector werknemers tewerkstelden. Ze zeggen niet hoeveel vacatures er waren of in welke functies.",
+        "marketingactie": "Maak een socialemediapost met de 7.354 nieuwe werkgevers en 23.829 tewerkgestelde personen, en nodig nieuwe werkgevers uit om hun personeelsnoden met Go4Jobs te bespreken.",
+        "kanttekening": "Controleer vóór publicatie de sectorafbakening en de definitie van ‘nieuwe werkgever’; die is niet hetzelfde als een nieuw opgericht bedrijf."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 65,
+        "motivatie": "De cijfers zijn relevant voor lokale werkgevers, maar zeggen niets over vacatures of functies. De invalshoek is bruikbaar als werkgeverspost, mits de sectorafbakening en definitie ",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De cijfers en oproep tot gesprek over personeelsnoden richten zich vooral tot werkgevers en HR."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1129,9 +1129,11 @@
     "live-sector-d9810037d86f6": "2026-12-11T23:34:18Z",
     "live-concurrent-2292a0b91dc12": "2026-12-11T23:34:18Z",
     "live-concurrent-ed0c5be9cc374": "2026-12-12T22:14:30Z",
-    "live-sector-316d4ff2e4e01": "2026-12-12T22:14:30Z"
+    "live-sector-316d4ff2e4e01": "2026-12-12T22:14:30Z",
+    "live-concurrent-e67a37b5c6161": "2026-12-15T01:50:06Z",
+    "live-sector-e0c26de6979f7": "2026-12-15T01:50:06Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
