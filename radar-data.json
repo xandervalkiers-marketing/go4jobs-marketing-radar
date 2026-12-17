@@ -1,42 +1,9 @@
 {
-  "updated_at": "2026-12-16T17:16:36Z",
+  "updated_at": "2026-12-17T13:09:37Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
-    "items": [
-      {
-        "id": "news-vdab-oct",
-        "category": "sector",
-        "kind": "Arbeidsmarkt",
-        "date": "5 nov 2026",
-        "sort": 20261105,
-        "source": "VDAB",
-        "title": "214.804 werkzoekenden in Vlaanderen eind oktober",
-        "summary": "Het aantal werkzoekenden zonder werk ligt 4% lager dan in oktober 2025. De groep met een uitkeringsaanvraag daalde in dezelfde periode met 23%.",
-        "impact": "Een andere samenstelling van de arbeidsmarkt vraagt om duidelijke begeleiding en lokale kandidatencommunicatie. Niet automatisch een bewijs van minder rekruteringskansen.",
-        "url": "https://www.vdab.be/nieuws-voor-de-pers/23-minder-werkzoekenden-met-een-uitkeringsaanvraag",
-        "topic": "Wat betekenen de nieuwste VDAB-cijfers voor wie werk zoekt in Vlaanderen?",
-        "audience": "kandidaten en werkgevers",
-        "priority": "Hoog",
-        "article_url": "https://www.vdab.be/nieuws-voor-de-pers/23-minder-werkzoekenden-met-een-uitkeringsaanvraag",
-        "ai_analysis": {
-          "samenvatting": "Eind oktober 2026 telde Vlaanderen 214.804 werkzoekenden zonder werk, 4% minder dan een jaar eerder. Het aantal met een uitkeringsaanvraag daalde 23%, terwijl voormalig niet-beroepsactieve werkzoekenden met 23% stegen.",
-          "betekenis": "De cijfers tonen een verschuiving tussen categorieën werkzoekenden, maar zeggen op zichzelf niet hoeveel mensen beschikbaar zijn voor vacatures. Arvastat toont voortaan ook de maand en het kwartaal van uitkeringseindes.",
-          "marketingactie": "Laat een recruiter gemeentecijfers en uitkeringseinddatums in Arvastat controleren vóór lokale jobinformatiecampagnes, en baseer de timing op de actuele cijfers.",
-          "kanttekening": "Controleer de actuele gemeentecijfers en definities. Uitkeringseinddatums zijn momentopnames en kunnen na tewerkstelling of moederschapsrust opschuiven."
-        },
-        "ai_version": 2,
-        "ai_status": "geanalyseerd",
-        "content_score": {
-          "score": 72,
-          "motivatie": "Relevante Vlaamse arbeidsmarktdata met een bruikbare lokale toepassing voor recruiters. De verschuiving tussen categorieën vraagt nuance: de cijfers zeggen niet hoeveel mensen besc",
-          "basis": "geanalyseerde brontekst",
-          "platform": "linkedin",
-          "platformreden": "De cijfers en Arvastat-tip bieden een concreet marktinzicht voor recruiters en werkgevers."
-        },
-        "content_score_version": 2
-      }
-    ],
+    "items": [],
     "alerts": [
       {
         "id": "alert-student",
@@ -559,40 +526,6 @@
       "content_score_version": 2
     },
     {
-      "id": "live-sector-1ba5561944b04",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "06/11/2026",
-      "sort": 20261106,
-      "source": "Statbel",
-      "title": "Productiewaarde van de landbouwsector stijgt in 2025 met 2,5% - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkRacUhVSDQ0RlhSWGFiRG9BSnprY1hIZ0lwaXhuZEJkc0NtNTB4T1VHX2dpdUdsRFdkZU1xS0hLVUNHNnV5VVpPUDRldjYyZjllR0ZtaW1Rdnd4NnFyYzdqNHp0RHdpbV9ZczBVMDJNbWhpeC1FcDZJdGxVaWFrT1U5V0hKZUlMWDJvclZPREYybGV3?oc=5",
-      "topic": "Productiewaarde van de landbouwsector stijgt in 2025 met 2,5% - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-28T07:29:50Z",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/productiewaarde-van-de-landbouwsector-stijgt-2025-met-25",
-      "ai_analysis": {
-        "samenvatting": "De definitieve landbouweconomische rekeningen tonen voor 2025 een stijging van de productiewaarde met 2,5%. Dierlijke productie groeit met 7,4%, terwijl groenten en tuinbouwproducten met 9,5% dalen.",
-        "betekenis": "De cijfers gaan over productiewaarde, niet over werkgelegenheid of personeelsvraag. Ze tonen dus geen aantoonbare aanleiding voor Go4Jobs om de wervingscommunicatie aan te passen.",
-        "marketingactie": "Geen directe actie op basis van dit artikel.",
-        "kanttekening": "Controleer afzonderlijke arbeidsmarkt- of vacaturegegevens voordat je conclusies trekt over personeelsbehoeften in de landbouw."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 12,
-        "motivatie": "De cijfers zijn actueel en concreet, maar gaan over landbouwproductiewaarde en zeggen niets over vacatures of personeelsvraag. Er is geen sterke Go4Jobs-invalshoek zonder aanvullen",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Zonder gegevens over werkgelegenheid of vacatures biedt dit artikel geen zinvolle basis voor eigen Go4Jobs-content."
-      },
-      "content_score_version": 2
-    },
-    {
       "id": "live-concurrent-066c2fd71f900",
       "category": "concurrent",
       "kind": "Concurrentiecontent",
@@ -1067,6 +1000,74 @@
         "platformreden": "De cijfers en oproep tot gesprek over personeelsnoden richten zich vooral tot werkgevers en HR."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-fcfbb5300fb70",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "09/12/2026",
+      "sort": 20261209,
+      "source": "Randstad",
+      "title": "reële loongroei in technologiesector ligt nagenoeg stil.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcW4weUctUEE2bFpsd0FqaXY0TldwcjY2bmdUenI0NTdMSE9McFJfcTlzWF9JODNjLUZzRzYzWXl4RzdfaGs5R3lURVRoRzdseVZHSDV2djFSemFYbkhiQVZ5Wk5yaEVMcF91aUNsVWFZeW5XbnlIYzgxUC12a25jOFhpR18xZWIzeGFKRXdIam9hZC1tNkVraA?oc=5",
+      "topic": "reële loongroei in technologiesector ligt nagenoeg stil.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-17T13:09:37Z",
+      "article_url": "https://www.randstad.be/over-ons/nieuws/reele-loongroei-technologiesector-ligt-nagenoeg-stil/",
+      "ai_analysis": {
+        "samenvatting": "De mediane salarisstijging in tech bedraagt 2,21% inclusief indexatie, maar slechts 0,12% exclusief indexatie. 49% kreeg geen individuele opslag bovenop de index.",
+        "betekenis": "De cijfers tonen dat werkgevers in de technologiesector selectief omgaan met opslag. Dit sluit niet rechtstreeks aan bij Go4Jobs’ focus op productie, logistiek en lokale kmo’s.",
+        "marketingactie": "Geen directe actie: het artikel biedt geen concrete aanleiding voor een Go4Jobs-campagne binnen de genoemde focussectoren.",
+        "kanttekening": "Controleer de onderzoeksomvang: de tekst noemt zowel 37.610 loonpakketten bij 127 organisaties als meer dan 375.000 bij 1.121 organisaties."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 25,
+        "motivatie": "De cijfers over loonopslag kunnen beperkt relevant zijn voor werkgevers, maar richten zich op tech en sluiten weinig aan bij productie, logistiek en lokale kmo’s. Bovendien is de v",
+        "basis": "geanalyseerde brontekst",
+        "platform": "geen",
+        "platformreden": "Geen zinvolle Go4Jobs-invalshoek binnen de focussectoren; de cijfers zijn bovendien intern tegenstrijdig."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-9611db0f16eff",
+      "category": "sector",
+      "kind": "Arbeidsmarkt",
+      "date": "08/12/2026",
+      "sort": 20261208,
+      "source": "VDAB",
+      "title": "Vynova: oriëntatiebeurs voor ex-werknemers op 13 januari",
+      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEk3RTlEckEyWkxrRHNvWlZUNk5DSnZxdmJ4dnlYeXU3YXhSMFJBeG0yVnFSYzU0RV9CRVpvZkRKbGtMcUpEdks3NGVicFE1Z2FaMExFZ3dZcjVrYlQ2NUM0VWVTdkltSHFocnI5RThRTkNOUEZ3ODdlT2ZJa2h1NHhFNXBNbVgycXBSSW1TejZrTHZEZVhCZDRTZE9kUzh1aWFiSHBB?oc=5",
+      "topic": "Vynova: oriëntatiebeurs voor ex-werknemers op 13 januari",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-17T13:09:37Z",
+      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/limburg/vynova-orientatiebeurs-voor-ex-werknemers-op-13-januari",
+      "ai_analysis": {
+        "samenvatting": "VDAB organiseert op 13 januari in Tessenderlo-Ham een oriëntatiebeurs voor ex-werknemers van Vynova, samen met Hura en het lokaal bestuur. De beurs biedt contact met regionale werkgevers en informatie over VDAB-opleidingen.",
+        "betekenis": "Bij Vynova verloren 530 vaste medewerkers hun job, onder wie technische en logistieke profielen. De beurs is gericht op zowel werk zoeken in een gelijkaardige functie als omscholing.",
+        "marketingactie": "Vraag VDAB of Go4Jobs regionale vacatures voor operatoren, onderhoudsmedewerkers of logistiek medewerkers mag voorstellen op de oriëntatiebeurs.",
+        "kanttekening": "Controleer bij VDAB het jaar en of de beurs nog plaatsvindt, en vraag na of externe werkgevers of uitzendbedrijven kunnen deelnemen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 68,
+        "motivatie": "Sterke regionale link met technische en logistieke profielen en een concrete kans om werkzoekenden te helpen. De beursdatum en deelnamevoorwaarden moeten eerst worden bevestigd; zo",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een lokale, kandidaatgerichte oproep past bij Facebook en Instagram, zodra datum en deelname van Go4Jobs bevestigd zijn."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1131,9 +1132,11 @@
     "live-concurrent-ed0c5be9cc374": "2026-12-12T22:14:30Z",
     "live-sector-316d4ff2e4e01": "2026-12-12T22:14:30Z",
     "live-concurrent-e67a37b5c6161": "2026-12-15T01:50:06Z",
-    "live-sector-e0c26de6979f7": "2026-12-15T01:50:06Z"
+    "live-sector-e0c26de6979f7": "2026-12-15T01:50:06Z",
+    "live-concurrent-fcfbb5300fb70": "2026-12-17T13:09:37Z",
+    "live-sector-9611db0f16eff": "2026-12-17T13:09:37Z"
   },
-  "new_count": 0,
+  "new_count": 2,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
