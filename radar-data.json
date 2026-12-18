@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T13:09:37Z",
+  "updated_at": "2026-12-18T12:50:00Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 3,
+  "sources_ok": 2,
   "baseline": {
     "items": [],
     "alerts": [
@@ -84,40 +84,6 @@
   },
   "live": [
     {
-      "id": "live-sector-abb469e60311f",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "10/11/2026",
-      "sort": 20261110,
-      "source": "VDAB",
-      "title": "Vacaturebericht oktober 2026",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXBwQ0cwWFJYMmREaEZzQlFtNW9qblQ4aXNvcXpwLXBtUE5IMmtha3lDNDlBeHRXd3FHYkM0OUoxLUJhdGZzN25MbTh0T2FkNDRoa1Ixb1EtQ2FvY1NXQy1DeUo2QXd3ZUMtYWRFZi1Kb25JTVQ1b25rOW9BV19VVkhodw?oc=5",
-      "topic": "Vacaturebericht oktober 2026",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-12T07:33:46Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/algemeen/vacaturebericht-oktober-2026",
-      "ai_analysis": {
-        "samenvatting": "VDAB kreeg in de twaalf maanden tot oktober 2026 rechtstreeks 234.053 vacatures gemeld binnen NECzU. Dat is 15% minder dan in de twaalf maanden ervoor en lager dan het dieptepunt van februari 2021.",
-        "betekenis": "De daling slaat op rechtstreeks gemelde vacatures binnen NECzU, niet op uitzendopdrachten. Ze zegt dus niet op zichzelf hoe de vraag naar uitzendkrachten evolueerde.",
-        "marketingactie": "Maak een werkgeverspost met de daling van 15% en vermeld duidelijk dat uitzendopdrachten buiten de telling vallen.",
-        "kanttekening": "Controleer de publicatiedatum en raadpleeg VDAB-statistieken per sector of gemeente voor je de trend toepast op lokale klanten."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 42,
-        "motivatie": "De daling van 15% is relevant voor werkgevers, maar geldt alleen voor rechtstreeks gemelde vacatures binnen NECzU en zegt niets op zichzelf over uitzendopdrachten. De titel verwijs",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "LinkedIn past bij een werkgeversgerichte marktduiding; publiceer pas na controle van de datum en de VDAB-cijfers."
-      },
-      "content_score_version": 2
-    },
-    {
       "id": "live-sector-12efc15a81cbe",
       "category": "sector",
       "kind": "Arbeidsmarkt",
@@ -148,40 +114,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een visuele, gerichte uitnodiging kan technisch geprofileerde kandidaten snel naar de inschrijving voor de gratis ontmoetingsdag leiden."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-concurrent-24db91d59835c",
-      "category": "concurrent",
-      "kind": "Concurrentiecontent",
-      "date": "10/11/2026",
-      "sort": 20261110,
-      "source": "Randstad",
-      "title": "hr actuapodcast: de arbeidsmarkt verandert, maar veranderen we snel genoeg mee",
-      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmRXN1F1T3U5eU5Kb0lwcjQ3Z1BDcVVVQ0FmT1haLVhlR3FYYzEtZFpocjhlNUZEWlhxTUJsajc5SllHS0tabHZQck5FaVhNemZlMTBRSmI2UURNVUc4clNzT3NCUlNWZkZBMDBjc2lwbGhmaHlLV2taNmhGQ0pjTkg3MHd0ellPTW1oY0xaRlJHR2d2LXozN3VxY3VyUDF3UHlaY1MtQXVxRTJpbXgyN3cxVGxQLThzZ3Jwa0pB?oc=5",
-      "topic": "hr actuapodcast: de arbeidsmarkt verandert, maar veranderen we snel genoeg mee",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-13T07:30:24Z",
-      "article_url": "https://www.randstad.be/workforce360/flexibility-labour-market/hr-actuapodcast-arbeidsmarkt-verandert-veranderen-we-snel/",
-      "ai_analysis": {
-        "samenvatting": "De podcast bespreekt zes HR-thema’s, waaronder de verschuiving van vaste functies naar wendbare skills en de groeiende verantwoordelijkheid van werkgevers. Ook komen onbenut talent, leefloners en schaarser wordende loonsverhogingen aan bod.",
-        "betekenis": "De genoemde verschuiving naar wendbare skills kan een gesprek met werkgevers op gang brengen. De artikeltekst bevat geen concrete inzichten of adviezen om die verschuiving te vertalen naar Go4Jobs’ aanpak.",
-        "marketingactie": "Geen directe actie: de tekst noemt podcastthema’s, maar geeft onvoldoende concrete inhoud voor een onderbouwde campagne of advies.",
-        "kanttekening": "Controleer de podcastaflevering en de genoemde salarisstudie voor details en onderbouwing; die staan niet in de artikeltekst."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 31,
-        "motivatie": "Arbeidsmarkt en skills zijn relevant voor werkgevers en uitzendarbeid, maar de tekst noemt vooral brede podcastthema’s zonder concrete inzichten of toepasbaar advies.",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Zonder details uit de podcast is er onvoldoende onderbouwde inhoud voor een eigen Go4Jobs-post."
       },
       "content_score_version": 2
     },
@@ -1068,6 +1000,74 @@
         "platformreden": "Een lokale, kandidaatgerichte oproep past bij Facebook en Instagram, zodra datum en deelname van Go4Jobs bevestigd zijn."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-56af10a1f0cc3",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "04/12/2026",
+      "sort": 20261204,
+      "source": "Randstad",
+      "title": "een flexijobber aanwerven: wat betekent dit voor jou?",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXpreDU2UlRMWXZTZDc0RlZaRDg2cU11amNqUG54cmViOXFxQXQ3TGJFTVZMZVFGZVZjd0xES2dNa0FGdzlSa0tMUlk3cFRLa0xERFJqYVhlMVVQNkx4NDRTTElQb0dqTmJpQkluVnNhRk44NFVRaVlTdDkxWHhHc2xCMmZSWkhYTU9OeWc3ZmNHZmp1X1ZxbTlSVTB6UQ?oc=5",
+      "topic": "een flexijobber aanwerven: wat betekent dit voor jou?",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-18T12:50:00Z",
+      "article_url": "https://www.randstad.be/workforce360/flexibility-labour-market/een-flexijobber-aanwerven-win-win/",
+      "ai_analysis": {
+        "samenvatting": "Het artikel stelt dat flexi-jobs vanaf 1 juli 2026 uitbreiden naar bijna alle sectoren, met een opt-out per sector. Het noemt 28% werkgeversbijdrage en zegt dat flexijobbers soms opleiding nodig hebben.",
+        "betekenis": "De sectorale opt-out betekent dat flexi-inzet niet vanzelfsprekend is voor elke klant. Een sectorcheck is daarom nodig vóór Go4Jobs flexi-inzet voorstelt aan productie-, logistieke of kmo-klanten.",
+        "marketingactie": "Stuur klanten een korte mail over de aangekondigde uitbreiding en vraag hun sector op, zodat Go4Jobs de opt-outstatus kan controleren vóór flexi-inzet wordt voorgesteld.",
+        "kanttekening": "Controleer de actuele ingangsdatum en opt-out per sector: de tekst wisselt tussen ‘sinds 1 juli’ en ‘vanaf 1 juli 2026’."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 69,
+        "motivatie": "Relevant voor kmo- en werkgeversklanten: de sectorale opt-out en mogelijke opleidingsbehoefte geven Go4Jobs een concrete aanleiding om sectoren te controleren. De tegenstrijdige in",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een praktische sectorcheck en de impact voor werkgevers passen bij LinkedIn; verifieer eerst de ingangsdatum en opt-outs."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-60e5bface6bd4",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "02/12/2026",
+      "sort": 20261202,
+      "source": "Statbel",
+      "title": "Slechts een op vier personen met ernstige langdurige hinder heeft een job - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzFUMWFWUjEwM2lJUFBscGVKQmRvMnVhR09wM0lrTjduQURxcTVqNTlTR1dYVGVXTUZza3QwRV9HSldoajg4WVp1bGFWTzFnTEdfVFVFc1ptYkU2LXdPSUdNRGVxbDRnZFBvLXN0WWwxSGpGNG5jdHFUWVVnaTc5aWhISU5fMHZJVDhNenhCYnFhTnk3ZkVib2kxSXlCdW94Z1lrVnNweGFXeVE?oc=5",
+      "topic": "Slechts een op vier personen met ernstige langdurige hinder heeft een job - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-18T12:50:00Z",
+      "article_url": "https://statbel.fgov.be/nl/nieuws/slechts-een-op-vier-personen-met-ernstige-langdurige-hinder-heeft-een-job",
+      "ai_analysis": {
+        "samenvatting": "Statbel schat dat 515.000 Belgen van 15 tot 64 jaar ernstige langdurige hinder ervaren; 26% heeft een job. Bij de niet-werkenden die nog zouden kunnen werken en ondersteuning nodig hebben, noemt 52% aangepaste taken en 42% aanpassing van de hoeveelheid werk.",
+        "betekenis": "Aanpassing van taken en werkhoeveelheid zijn vaak genoemde vormen van ondersteuning bij deze groep. Dat geeft Go4Jobs een concrete aanleiding om ernaar te vragen, zonder te veronderstellen dat elke kandidaat dit nodig heeft.",
+        "marketingactie": "Voeg aan de intake voor kandidaten die aangeven nog te kunnen werken één vraag toe: welke aanpassing van taken of werkhoeveelheid zou helpen? Bespreek de mogelijkheden met de klant vóór matching.",
+        "kanttekening": "Controleer bij kandidaat en klant welke aanpassingen haalbaar zijn. De cijfers zijn enquête-inschattingen en de antwoorden over hinder zijn subjectief."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 84,
+        "motivatie": "Sterke aansluiting bij kandidaten en uitzendarbeid, met concrete Statbel-cijfers en een direct toepasbare vraag voor intake en matching. De cijfers zijn bruikbaar, maar zonder datu",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De cijfers en intake-aanpak geven werkgevers en HR een concrete aanleiding om inclusieve matching te bespreken."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1134,7 +1134,9 @@
     "live-concurrent-e67a37b5c6161": "2026-12-15T01:50:06Z",
     "live-sector-e0c26de6979f7": "2026-12-15T01:50:06Z",
     "live-concurrent-fcfbb5300fb70": "2026-12-17T13:09:37Z",
-    "live-sector-9611db0f16eff": "2026-12-17T13:09:37Z"
+    "live-sector-9611db0f16eff": "2026-12-17T13:09:37Z",
+    "live-concurrent-56af10a1f0cc3": "2026-12-18T12:50:00Z",
+    "live-sector-60e5bface6bd4": "2026-12-18T12:50:00Z"
   },
   "new_count": 2,
   "content_score_backfill_ran": true,
