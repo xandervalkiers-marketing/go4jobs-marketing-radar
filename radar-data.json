@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:13:49Z",
+  "updated_at": "2026-12-20T12:21:50Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -83,40 +83,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-12efc15a81cbe",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "10/11/2026",
-      "sort": 20261110,
-      "source": "VDAB",
-      "title": "Ontmoetingdag brengt maritieme talenten en werkgevers samen op 18 november in Zeebrugge",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0ZjN1F4WUEwUy03MzZIZVB5XzJ1NC1ERjBMdllXUnhsTm0wLVlDUEQ2M0F1MGk2akh6aFRBVlJNT0ZqdGNzX0JWTVota3pybXgtMl96aHlYNExicndTSV9RUlQwN1EwT0lzbVBPdHZXaUV6MmxnMlRnVEdfQWdTZEpxUUUtYWhXTFBlbXAtQU9uRlM2OEtLaVZfUTJ0R1M3SXgyb0ZJWGJ1WlZCTkNGWm9HSU4ybGlEZVE?oc=5",
-      "topic": "Ontmoetingdag brengt maritieme talenten en werkgevers samen op 18 november in Zeebrugge",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-12T07:33:46Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/west-vlaanderen/ontmoetingdag-brengt-maritieme-talenten-en-werkgevers-samen-op",
-      "ai_analysis": {
-        "samenvatting": "VDAB organiseert op 18 november 2026 in Zeebrugge een gratis ontmoetingsdag voor technisch talent en werkgevers uit de maritieme en offshoresector. Het programma omvat panelgesprekken, speeddates en een kennismaking met nieuwe technologieën.",
-        "betekenis": "Deelnemende werkgevers zijn onder meer Jan De Nul, DEME en Exmar. Dit kan interessant zijn voor Go4Jobs-kandidaten met een technisch profiel die een job in de maritieme sector overwegen.",
-        "marketingactie": "Deel de VDAB-uitnodiging gericht met technisch geprofileerde kandidaten die interesse tonen in maritiem werk, en verwijs naar de inschrijving voor de gratis ontmoetingsdag.",
-        "kanttekening": "Controleer vóór verspreiding of inschrijven nog mogelijk is en of datum, locatie en programma ongewijzigd zijn."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 73,
-        "motivatie": "Een concrete, gratis ontmoetingsdag in Zeebrugge is relevant voor technisch geprofileerde kandidaten die maritiem werk overwegen. De bekende werkgevers en speeddates bieden een dui",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een visuele, gerichte uitnodiging kan technisch geprofileerde kandidaten snel naar de inschrijving voor de gratis ontmoetingsdag leiden."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-e6f3d844f96b9",
       "category": "sector",
@@ -1068,6 +1034,40 @@
         "platformreden": "De cijfers en intake-aanpak geven werkgevers en HR een concrete aanleiding om inclusieve matching te bespreken."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-3b43c3f610071",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Transities op de arbeidsmarkt - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0VBRHY5dldLWnRTN3dfVXhaeFNXMnYxNUJZMk56YjJ4aDFnWHpXMEZuQnBfQjJXSVl1b18wU09RV3I3ajRIU2VqLUIwNzM1OW9nV05zdlMxcUs0ZFBnVlhjVEtQMWhzMHloQjh3aXNGUXFhenRIYWx3dzh0eUIzZzhvdTdaQlIzd0tvLTJFamRxb1FUeEE?oc=5",
+      "topic": "Transities op de arbeidsmarkt - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-20T12:21:50Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/transities-op-de-arbeidsmarkt",
+      "ai_analysis": {
+        "samenvatting": "Statbel meldt dat 40,5% van de werklozen in het derde kwartaal van 2025 een jaar later aan het werk was, tegenover 30,2% een jaar eerder. Bij vrouwen en laaggeschoolden bleef of daalde dat aandeel tegenover vorig jaar.",
+        "betekenis": "De cijfers wijzen op meer doorstroom van werkloosheid naar werk, maar die vooruitgang geldt niet voor vrouwen en laaggeschoolden. Dat biedt een concreet aanknopingspunt om te peilen naar hun drempels bij solliciteren.",
+        "marketingactie": "Vraag kandidaten en klanten in een korte bevraging welke drempels vrouwen en laaggeschoolden ervaren bij solliciteren, en gebruik de antwoorden om de vacaturecommunicatie aan te scherpen.",
+        "kanttekening": "De cijfers zijn schattingen uit een steekproef; controleer ook de vermelde meetperiode T3 2025–T3 2026 vóór publicatie."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 78,
+        "motivatie": "De cijfers zijn relevant voor kandidaten en werkgevers en geven een concreet aanknopingspunt rond drempels voor vrouwen en laaggeschoolden. De voorgestelde bevraging maakt de inval",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De cijfers en mogelijke drempels bieden een relevant arbeidsmarktinzicht voor werkgevers en HR."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1136,9 +1136,10 @@
     "live-concurrent-fcfbb5300fb70": "2026-12-17T13:09:37Z",
     "live-sector-9611db0f16eff": "2026-12-17T13:09:37Z",
     "live-concurrent-56af10a1f0cc3": "2026-12-18T12:50:00Z",
-    "live-sector-60e5bface6bd4": "2026-12-18T12:50:00Z"
+    "live-sector-60e5bface6bd4": "2026-12-18T12:50:00Z",
+    "live-sector-3b43c3f610071": "2026-12-20T12:21:50Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
