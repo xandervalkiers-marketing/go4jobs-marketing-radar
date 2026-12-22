@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:28:18Z",
+  "updated_at": "2026-12-22T14:05:13Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -114,40 +114,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een lokale Facebook- of Instagram-post kan werkzoekenden uit Diest visueel en rechtstreeks op de beurs wijzen."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-88b4c5aefb365",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "12/11/2026",
-      "sort": 20261112,
-      "source": "Statbel",
-      "title": "Totale productie in de marktgeoriënteerde sectoren - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXc1VF9pNzFKMTFrc3dsamNhQncyV2t4TjJVV3haNVNwdU1LVE9ZTTJZenRuRGlCQWtpVHJsb3BqRHZKTjFBRl9rQUdBVzI4Z05uLWk4bDZOYWdsOG1jTFFlTm9DbEVLZWpmQzR3TUlqU2Y3TnppRUF6R1JHUkhGX3Z0dWxpYU1WcXdqZndNRTFRa0x5UjZIc0lhTzh0YTdlQlloR1VNcHBVSC1tVEZ4M3VNQjA?oc=5",
-      "topic": "Totale productie in de marktgeoriënteerde sectoren - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-09T10:23:11Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/totale-productie-de-marktgeorienteerde-sectoren",
-      "ai_analysis": {
-        "samenvatting": "In augustus 2026 lag de productie in de industrie 7,1% lager dan een jaar eerder en 5,1% lager dan in juli. De cijfers voor juli en augustus zijn voorlopig.",
-        "betekenis": "De daling in de industrie is relevant voor Go4Jobs’ productieklanten, maar zegt op zichzelf niets over hun personeelsbehoefte.",
-        "marketingactie": "Stuur productieklanten een korte update met de Statbel-daling van 7,1% op jaarbasis en vraag hoe hun personeelsbehoefte evolueert.",
-        "kanttekening": "Controleer of de cijfers intussen definitief zijn en of de daling ook zichtbaar is bij de lokale klanten van Go4Jobs."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 68,
-        "motivatie": "Sterke link met productieklanten en een concreet gesprekshaakje rond personeelsbehoefte. De cijfers zijn voorlopig en tonen niet wat dit betekent voor lokale klanten; eerst verifië",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "Een korte marktupdate met vraag aan werkgevers past bij LinkedIn; vermeld duidelijk dat de cijfers voorlopig zijn."
       },
       "content_score_version": 2
     },
@@ -288,40 +254,6 @@
       "content_score_version": 2
     },
     {
-      "id": "live-sector-bdce29a65ddc8",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "12/11/2026",
-      "sort": 20261112,
-      "source": "Statbel",
-      "title": "Totale productie in de marktgeoriënteerde sectoren - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXc1VF9pNzFKMTFrc3dsamNhQncyV2t4TjJVV3haNVNwdU1LVE9ZTTJZenRuRGlCQWtpVHJsb3BqRHZKTjFBRl9rQUdBVzI4Z05uLWk4bDZOYWdsOG1jTFFlTm9DbEVLZWpmQzR3TUlqU2Y3TnppRUF6R1JHUkhGX3Z0dWxpYU1WcXdqZndNRTFRa0x5UjZIc0lhTzh0YTdlQlloR1VNcHBVSC1tVEZ4M3VNQjA?oc=5",
-      "topic": "Totale productie in de marktgeoriënteerde sectoren - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-23T07:49:46Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/totale-productie-de-marktgeorienteerde-sectoren",
-      "ai_analysis": {
-        "samenvatting": "In augustus 2026 steeg de totale productie op jaarbasis met 0,6%, maar daalde de industrie met 7,1%. Tegenover juli daalde de productie in alle sectoren; de cijfers voor juli en augustus zijn voorlopig.",
-        "betekenis": "De daling van 7,1% op jaarbasis in de industrie kan relevant zijn voor Go4Jobs’ industriële klanten. Het artikel zegt niets over hun personeelsbehoefte.",
-        "marketingactie": "Vraag industriële klanten in een korte check-in of de productiedaling van 7,1% hun aanwervingsplannen beïnvloedt.",
-        "kanttekening": "Controleer de definitieve Statbel-cijfers en toets de impact bij klanten; het artikel vermeldt geen lokale cijfers of vacature-evolutie."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 58,
-        "motivatie": "De industriële productiedaling is relevant voor Go4Jobs’ industriële klanten en biedt een concrete aanleiding om hun aanwervingsplannen te bevragen. De cijfers zijn voorlopig en ze",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De productiecijfers bieden een voorzichtig marktinzicht voor werkgevers; toets de mogelijke impact eerst bij industriële klanten."
-      },
-      "content_score_version": 2
-    },
-    {
       "id": "live-sector-0097bdc3e7b60",
       "category": "sector",
       "kind": "Arbeidsmarkt",
@@ -386,40 +318,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een korte, lokale terugblik kan kandidaten aanspreken; verifieer eerst de cijfers en of er een vervolg komt."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-2aa68eb68cbdb",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "12/11/2026",
-      "sort": 20261112,
-      "source": "Statbel",
-      "title": "Totale productie in de marktgeoriënteerde sectoren - augustus 2026 - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFlsU2t1SjZCdWhtd1d2empXcGVwR1c1RFE2RmpPVmZZdnVDdEhtSzRtZkQ3U0ZvS3lxSXphQzM1V2tMTWpnUy1tN1JnOGlGbkMtSVdxVTF6cmRlZjh2ZC1UTWZXcWItNTJkMXVWQkJReksyN3VDckZNZnhzcXU3dVdGNnE5bXhDNkxJdEZOT0lJVk1WVU1DVnZhcw?oc=5",
-      "topic": "Totale productie in de marktgeoriënteerde sectoren - augustus 2026 - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-28T07:29:50Z",
-      "article_url": "https://statbel.fgov.be/nl/nieuws/totale-productie-de-marktgeorienteerde-sectoren-augustus-2026",
-      "ai_analysis": {
-        "samenvatting": "In augustus 2026 steeg de totale productie 0,6% tegenover een jaar eerder. In de industrie daalde ze 7,1% op jaarbasis en 5,1% tegenover juli; de cijfers zijn voorlopig.",
-        "betekenis": "De productiedaling in de industrie kan wijzen op veranderende personeelsbehoeften bij productiebedrijven. De cijfers tonen niet aan of de vraag naar uitzendkrachten daalt.",
-        "marketingactie": "Laat accountmanagers productieklanten vragen of de productiedaling van 7,1% hun personeelsplanning beïnvloedt.",
-        "kanttekening": "De cijfers voor juli en augustus 2026 zijn voorlopig; controleer ze bij een latere publicatie opnieuw."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 53,
-        "motivatie": "De industriële productiedaling is relevant voor productiebedrijven, maar zegt op zichzelf niets over hun personeels- of uitzendbehoefte. De cijfers zijn bovendien voorlopig en bied",
-        "basis": "geanalyseerde brontekst",
-        "platform": "linkedin",
-        "platformreden": "De cijfers lenen zich voor een voorzichtige marktinzichtenpost voor productieklanten, met aandacht voor wat ze wel en niet zeggen over personeelsplann"
       },
       "content_score_version": 2
     },
@@ -1068,6 +966,100 @@
         "platformreden": "De cijfers en mogelijke drempels bieden een relevant arbeidsmarktinzicht voor werkgevers en HR."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-9c9aa4069a4b1",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Werkgelegenheid en werkloosheid - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYmFZZE5id1BBQ2N0OXFCZ0Q0R0RFVGFQSnZPdHQxbndQRnFlOURHeV83QWNyRGdvUDBPWWV4Q3duNS1EQVloUE40N3VnUEVxTVhfN1p6WWJVYVMtWTRnUmlGUHRYT2ZSdl9EU0FDWnZBMWRUMWYxcWdwZmFsOW5ta1FSQl81THhMSUw1b0g4RTdpcU9sclpORw?oc=5",
+      "topic": "Werkgelegenheid en werkloosheid - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-22T14:05:13Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/werkgelegenheid-en-werkloosheid",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal van 2026 bedraagt de Belgische werkloosheidsgraad 6,7%, het hoogste niveau sinds begin 2021. In Vlaanderen stijgt die van 4,0% naar 4,9%; bij 15-24-jarigen gaat de jeugdwerkloosheid van 18,2% naar 22,1%.",
+        "betekenis": "De stijging bij jongeren en in Vlaanderen kan wijzen op meer werkzoekende starters in de regio. Statbel waarschuwt wel dat kwartaalcijfers schattingen zijn en trends best over meerdere kwartalen worden beoordeeld.",
+        "marketingactie": "Laat Vlaamse kantoren actuele startersvacatures verzamelen en bundel die in één gerichte campagne voor jonge werkzoekenden.",
+        "kanttekening": "Controleer publicatiedatum en recentere cijfers; toets de trend over meerdere kwartalen en hou rekening met de onzekerheidsmarge van de steekproef."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 77,
+        "motivatie": "De stijging van de Vlaamse en jeugdwerkloosheid biedt een concrete aanleiding voor startersgerichte vacaturecontent. De cijfers zijn bruikbaar, maar controleer eerst de publicatied",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Een visuele, gerichte vacaturecampagne kan jonge werkzoekenden rechtstreeks bereiken."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-25b556280b5f1",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Meer werklozen aan het werk - Statbel",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6cWo4TDVOR1dpSmpxWGMwR3RTVnVXZDJWTG4zUUxFSUJ5UGRZZFlHNS1TaW4yTzFiRUwwVDE5VldUMDdSUFRZRWJwTzN5bmNjZVZfc1NybGM5Rjd5YnowYS1EczVDMVNiZmE4b2FlYTc?oc=5",
+      "topic": "Meer werklozen aan het werk - Statbel",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-22T14:05:13Z",
+      "article_url": "https://statbel.fgov.be/nl/nieuws/meer-werklozen-aan-het-werk-0",
+      "ai_analysis": {
+        "samenvatting": "Van de werklozen in T3 2025 was 40,5% een jaar later aan het werk; 32,4% bleef werkloos. Bij vrouwen en laaggeschoolden verbeterde de doorstroom naar werk niet tegenover het jaar ervoor.",
+        "betekenis": "De algemene doorstroom naar werk neemt toe, maar bij vrouwen en laaggeschoolden bleef die stabiel of lag ze lager dan een jaar eerder. Het artikel toont niet waardoor dat komt.",
+        "marketingactie": "Test één vacaturecampagne voor een lokale productie- of logistieke job met een duidelijke, laagdrempelige vacaturetekst en gerichte verspreiding onder werkzoekende vrouwen en laaggeschoolden; meet de reacties.",
+        "kanttekening": "Controleer regionale en sectorale uitsplitsingen vóór toepassing: het artikel bevat geen cijfers per sector, jobtype of vacature."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 74,
+        "motivatie": "De cijfers zijn relevant voor kandidaten en werkgevers, met een opvallend verschil bij vrouwen en laaggeschoolden. Een vacaturecampagne testen is concreet, maar regionale en sector",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een LinkedIn-post kan werkgevers en HR wijzen op de doorstroomcijfers en een gerichte vacaturetest voorstellen, zonder de oorzaak te claimen."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-00cdbef4029cf",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "25/11/2026",
+      "sort": 20261125,
+      "source": "Statbel",
+      "title": "Werknemers - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tTndkRGhETVVSNGFJS1JqdUh6NU5QdUppVUgzZ2FEbHJWOG9LSDNuU2oyenEtYkI1bEUxalF2azJLamJZN0x6X01vR2Z6QWtTQlBNZmJCY2xsalNVZ05kNHdVZ015S2wtTlBPd3pseWFnQllXNGNNMlVBR3o?oc=5",
+      "topic": "Werknemers - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-22T14:05:13Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/werknemers",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal van 2026 daalde de bruto werknemersindex in de industrie (exclusief bouw) met 1,4% tegenover een jaar eerder. De cijfers zijn voorlopig.",
+        "betekenis": "De daling wijst op minder werknemers in de industrie volgens deze index. Dat is geen bewijs van de personeelsvraag bij individuele bedrijven of in Vlaanderen.",
+        "marketingactie": "Deel de daling van 1,4% in een korte update voor productieklanten en gebruik die als aanleiding om hun actuele personeelsbehoefte te bespreken.",
+        "kanttekening": "Controleer de definitieve cijfers en de geografische reikwijdte vóór publicatie; de bron vermeldt voorlopige cijfers en geeft hier geen Vlaamse uitsplitsing."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd"
     }
   ],
   "first_seen_ids": {
@@ -1137,9 +1129,12 @@
     "live-sector-9611db0f16eff": "2026-12-17T13:09:37Z",
     "live-concurrent-56af10a1f0cc3": "2026-12-18T12:50:00Z",
     "live-sector-60e5bface6bd4": "2026-12-18T12:50:00Z",
-    "live-sector-3b43c3f610071": "2026-12-20T12:21:50Z"
+    "live-sector-3b43c3f610071": "2026-12-20T12:21:50Z",
+    "live-sector-9c9aa4069a4b1": "2026-12-22T14:05:13Z",
+    "live-sector-25b556280b5f1": "2026-12-22T14:05:13Z",
+    "live-sector-00cdbef4029cf": "2026-12-22T14:05:13Z"
   },
-  "new_count": 0,
-  "content_score_backfill_ran": true,
-  "platform_backfill_ran": true
+  "new_count": 3,
+  "content_score_backfill_ran": false,
+  "platform_backfill_ran": false
 }
