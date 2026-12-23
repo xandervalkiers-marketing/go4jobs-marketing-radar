@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T14:05:13Z",
+  "updated_at": "2026-12-23T13:51:57Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 3,
+  "sources_ok": 2,
   "baseline": {
     "items": [],
     "alerts": [
@@ -83,40 +83,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-e6f3d844f96b9",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "13/11/2026",
-      "sort": 20261113,
-      "source": "VDAB",
-      "title": "VDAB brengt lokaal talent en werkgevers samen op jobbeurs Diest",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcDNGX2V3QXFJWU1qU05qblBaeVdtbXdVRFozQkE5Q25sMFBWYzZySE9lTHZtenhoNm1RRVBJVFhwVmVoNDRnbzdaYmc2T0J3U0E5a3RyR0F0M1pVZExhSzBTemVEaC1jOFdPMnYyaWVhR2p4dG9BVjFjTVpxdzVBeHpjbHk1TERCdU00Z01CMDltOW9vSFlGbkhzQkdmcFB0YkN4Qng1bk12MWNEUXlkYXdQenRaZVd1R2c?oc=5",
-      "topic": "VDAB brengt lokaal talent en werkgevers samen op jobbeurs Diest",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-14T07:17:15Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/vlaams-brabant/vdab-brengt-lokaal-talent-en-werkgevers-samen-op-jobbeurs-diest",
-      "ai_analysis": {
-        "samenvatting": "VDAB organiseert op 10 november van 13 tot 16 uur een gratis jobbeurs in Diest, waar werkzoekenden rechtstreeks werkgevers kunnen ontmoeten. Magazijnmedewerker en productiemedewerker zijn populaire beroepen bij de lokale arbeidsreserve.",
-        "betekenis": "De beurs richt zich op lokaal talent, waaronder kandidaten die magazijn- of productiewerk ambiëren. Dat sluit aan bij Go4Jobs’ focus op logistiek en productie, maar het artikel bevestigt niet dat Go4Jobs deelneemt.",
-        "marketingactie": "Deel de VDAB-jobbeurs via Go4Jobs’ lokale kanalen en nodig werkzoekenden uit Diest met interesse in magazijn- of productiewerk uit om langs te gaan; link naar de inschrijfpagina.",
-        "kanttekening": "Controleer het jaar en de actuele beursdetails bij VDAB; het artikel vermeldt niet of Go4Jobs of uitzendbedrijven aanwezig zijn."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 68,
-        "motivatie": "Sterke lokale match met kandidaten in productie en logistiek en een concrete uitnodiging. De beursdatum mist een jaar; actuele details moeten eerst bij VDAB worden gecontroleerd.",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een lokale Facebook- of Instagram-post kan werkzoekenden uit Diest visueel en rechtstreeks op de beurs wijzen."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-e09bcb249548c",
       "category": "sector",
@@ -1059,7 +1025,83 @@
         "kanttekening": "Controleer de definitieve cijfers en de geografische reikwijdte vóór publicatie; de bron vermeldt voorlopige cijfers en geeft hier geen Vlaamse uitsplitsing."
       },
       "ai_version": 2,
-      "ai_status": "geanalyseerd"
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 55,
+        "motivatie": "Relevant voor productieklanten, maar de voorlopige index is niet Vlaams uitgesplitst en zegt niets over de personeelsvraag bij individuele bedrijven. Een update kan wel een gesprek",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte marktupdate met duidelijke kanttekeningen past bij werkgevers en HR, en kan het gesprek over personeelsbehoeften aanwakkeren."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-c1850b7366868",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Transities op de arbeidsmarkt - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0VBRHY5dldLWnRTN3dfVXhaeFNXMnYxNUJZMk56YjJ4aDFnWHpXMEZuQnBfQjJXSVl1b18wU09RV3I3ajRIU2VqLUIwNzM1OW9nV05zdlMxcUs0ZFBnVlhjVEtQMWhzMHloQjh3aXNGUXFhenRIYWx3dzh0eUIzZzhvdTdaQlIzd0tvLTJFamRxb1FUeEE?oc=5",
+      "topic": "Transities op de arbeidsmarkt - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-23T13:51:57Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/werk-opleiding/arbeidsmarkt/transities-op-de-arbeidsmarkt",
+      "ai_analysis": {
+        "samenvatting": "Van de werklozen in T3 2025 vond 40,5% een jaar later werk; een jaar eerder was dat 30,2%. Statbel baseert de transities op de Enquête naar de Arbeidskrachten.",
+        "betekenis": "De stijging wijst op meer doorstroom van werkloosheid naar werk. De cijfers tonen niet of die doorstroom specifiek geldt voor productie, logistiek of Go4Jobs.",
+        "marketingactie": "Plaats een socialemediabericht met de stijging van 30,2% naar 40,5%, vermeld Statbel als bron en nodig werkzoekenden uit om hun profiel bij Go4Jobs achter te laten.",
+        "kanttekening": "Controleer de publicatieperiode T3 2025–T3 2026 en de actualiteit van de cijfers; het zijn steekproefschattingen, geen exacte tellingen."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 64,
+        "motivatie": "De stijging van 30,2% naar 40,5% biedt een concreet kandidatenhaakje. De cijfers zijn niet sectorspecifiek en de actualiteit van de periode moet worden gecontroleerd.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "meta",
+        "platformreden": "Meta: de stijging leent zich voor een visuele kandidatenpost met bronvermelding en profieloproep."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-778baed1a0325",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "10/12/2026",
+      "sort": 20261210,
+      "source": "Statbel",
+      "title": "Demografie van de werkgevers in de profitsector - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHNkVnJGT1dNQ0F1RDlCRkNBcE5WY2tHdkVyb3M0NjdkYlFGaXVKMS1hbGYxRlBTd00wamZIQjhmOUt2cmZTRnc3c1FocGpIRHdnaWQwejZ6OU9hdlc4SFVuN2pzTVZlUWdPdlk1aUhaQXVSQkJaMUNlbzVTYjZoSnk0YTJ6TmJTNFdXajc2d2pFaTI5bzdGeHdZWGZ4VENucHAzS3FOSGd1eDhmSHNvZGJWRVdJLXNkYS1KNHd3?oc=5",
+      "topic": "Demografie van de werkgevers in de profitsector - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-23T13:51:57Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/ondernemingen/demografie-van-ondernemingen/demografie-van-de-werkgevers-de-profitsector",
+      "ai_analysis": {
+        "samenvatting": "In 2024 waren er 7.354 nieuwe werkgevers in industrie en marktdiensten, samen goed voor 23.829 werknemers. 3.065 werkgevers stopten hun activiteiten of tewerkstelling.",
+        "betekenis": "De cijfers tonen dat er in deze brede sectoren nieuwe werkgevers werknemers aanwierven. Ze zeggen niet hoeveel daarvan uitzendkrachten zochten of in Go4Jobs-regio’s actief zijn.",
+        "marketingactie": "Maak een korte LinkedIn-post met de 7.354 nieuwe werkgevers en 23.829 werknemers, en nodig startende werkgevers uit om met Go4Jobs hun rekruteringsbehoefte te bespreken.",
+        "kanttekening": "Controleer de afbakening van industrie en marktdiensten; de cijfers zijn niet uitgesplitst naar regio of uitzendwerk."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 55,
+        "motivatie": "De cijfers bieden een bruikbare werkgeversinvalshoek, maar zijn breed en zeggen niets over regio’s of uitzendwerk.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De werkgeverscijfers passen bij een marktinzicht voor kmo’s, mits de brede afbakening en beperkingen duidelijk vermeld worden."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1132,9 +1174,11 @@
     "live-sector-3b43c3f610071": "2026-12-20T12:21:50Z",
     "live-sector-9c9aa4069a4b1": "2026-12-22T14:05:13Z",
     "live-sector-25b556280b5f1": "2026-12-22T14:05:13Z",
-    "live-sector-00cdbef4029cf": "2026-12-22T14:05:13Z"
+    "live-sector-00cdbef4029cf": "2026-12-22T14:05:13Z",
+    "live-sector-c1850b7366868": "2026-12-23T13:51:57Z",
+    "live-sector-778baed1a0325": "2026-12-23T13:51:57Z"
   },
-  "new_count": 3,
-  "content_score_backfill_ran": false,
-  "platform_backfill_ran": false
+  "new_count": 2,
+  "content_score_backfill_ran": true,
+  "platform_backfill_ran": true
 }
