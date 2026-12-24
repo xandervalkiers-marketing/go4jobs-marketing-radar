@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T13:51:57Z",
+  "updated_at": "2026-12-24T13:56:17Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
-  "sources_ok": 2,
+  "sources_ok": 3,
   "baseline": {
     "items": [],
     "alerts": [
@@ -83,74 +83,6 @@
     ]
   },
   "live": [
-    {
-      "id": "live-sector-e09bcb249548c",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "16/11/2026",
-      "sort": 20261116,
-      "source": "VDAB",
-      "title": "Gentse bartenderopleiding trekt heel wat kandidaten",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUV9RSUVmdGdoMkJNSjk4Y0dRWUJ3ampLbzZocWx4YnZmRDN4Z2Rxc1REamRjUWp5RlZpZEU5U05jaURMUEJPLW1lWndJWFFRZnZzYU0zQ3dUeks5bloyTjNCczBtaDBLWlJPam9xV0g4T2E1Qmo2dHppZUY2ZTVBUHotRlZzdjVlZTZ2YVpqb3VxcDBzUUJQaXJjaVZ3VzltcVJtNXZwTXdadFE?oc=5",
-      "topic": "Gentse bartenderopleiding trekt heel wat kandidaten",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-18T07:31:10Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/oost-vlaanderen/gentse-bartenderopleiding-trekt-heel-wat-kandidaten",
-      "ai_analysis": {
-        "samenvatting": "In Gent startten 10 werkzoekenden met een bartenderopleiding van zes weken, gevolgd door drie weken stage. VDAB meldt 475 vacatures voor horecapersoneel in Gent in de afgelopen 12 maanden.",
-        "betekenis": "De opleiding en het genoemde aantal vacatures wijzen op vraag naar horecapersoneel in Gent. Het artikel gaat niet over productie, logistiek of lokale kmo’s in die sectoren.",
-        "marketingactie": "Geen directe actie: de opleiding en vacatures zijn gericht op horeca, buiten de vermelde focus van Go4Jobs.",
-        "kanttekening": "Controleer of Go4Jobs ook horecarekrutering in Gent aanbiedt voor er een mogelijke link wordt gelegd."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 19,
-        "motivatie": "De opleiding en vacatures bieden concrete lokale informatie, maar gaan uitsluitend over horeca. Dat sluit weinig aan bij Go4Jobs’ genoemde doelgroep in productie, logistiek en loka",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Geen zinvolle Go4Jobs-invalshoek zonder bevestiging dat Go4Jobs horecarekrutering in Gent aanbiedt."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-63c87d28e1da0",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "13/11/2026",
-      "sort": 20261113,
-      "source": "VDAB",
-      "title": "Faillissement Vynova: VDAB organiseert extra zitdagen voor getroffen werknemers",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN1FRSFUyam5TS28zanZKdWdnTGlXcUMxdUFSZ1UxNnB5T1RuQjkzb0lScnFpNmF1VWJUR2lUR1lUVy1lTEJRbHcxVlNKTmw1MVVURWpFS3ZRNWtsODYwVTV0dUF2VnlQQjFuXzRUTm5vd1d2a1NCQnB5X2p0RWVZaUo1MUpNV1ZRM04xZWQyVHNhTWhQM1dHOHVjdEljMkJtMWRMQ3JlU2drcFAxRE9ZTHdjNUs2UQ?oc=5",
-      "topic": "Faillissement Vynova: VDAB organiseert extra zitdagen voor getroffen werknemers",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-18T07:31:10Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/limburg/faillissement-vynova-vdab-organiseert-extra-zitdagen-voor-getroffen",
-      "ai_analysis": {
-        "samenvatting": "Na het faillissement van Vynova verliezen ongeveer 600 werknemers hun job. VDAB organiseert extra zitdagen in de regio Tessenderlo-Ham om hen te helpen zich als werkzoekende in te schrijven.",
-        "betekenis": "De extra zitdagen tonen hoe belangrijk persoonlijke ondersteuning is voor getroffen werknemers. Volgens het artikel moet de inschrijving binnen 8 kalenderdagen gebeuren.",
-        "marketingactie": "Deel een praktisch bericht voor getroffen Vynova-werknemers met de VDAB-inschrijfmogelijkheden en een link naar het overzicht van de zitdagen.",
-        "kanttekening": "Controleer vóór publicatie de actuele zitdagen en inschrijfinformatie bij VDAB; het artikel vermeldt dat het overzicht dagelijks wordt bijgewerkt."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 88,
-        "motivatie": "Zeer relevant en direct bruikbaar voor getroffen werknemers in de regio. Een praktisch bericht kan hen helpen tijdig de juiste VDAB-inschrijfmogelijkheden te vinden. Controleer wel",
-        "basis": "geanalyseerde brontekst",
-        "platform": "meta",
-        "platformreden": "Een duidelijke, deelbare post bereikt getroffen werknemers lokaal en maakt de zitdagen en inschrijfinformatie snel vindbaar."
-      },
-      "content_score_version": 2
-    },
     {
       "id": "live-sector-ac94cb1413f35",
       "category": "sector",
@@ -1102,6 +1034,40 @@
         "platformreden": "De werkgeverscijfers passen bij een marktinzicht voor kmo’s, mits de brede afbakening en beperkingen duidelijk vermeld worden."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-concurrent-8453705fd1de3",
+      "category": "concurrent",
+      "kind": "Concurrentiecontent",
+      "date": "22/12/2026",
+      "sort": 20261222,
+      "source": "Randstad",
+      "title": "de toekomst van werk in 2027: hoe AI organisaties en carrières hertekent.",
+      "summary": "Nieuw artikel gevonden bij Randstad. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTkNPN2hOWlEtUFBYVE94aWdYNVV4czBMeXVSTlZkVTR5T0RMVmdpb0NsU3dQWGtSVUNabVh4NlpXUTRqbEczb0wwQU14bDF4cjJZeC13WDlXaDllaEJYUndHNWFld0dSYzRYU0NoUWU5QkFwQVZxMFd5YlJDOHl0Vm10akpxbGJIbFVNcGlJcENJR1pYUFZhQ2RFOGdQTEZP?oc=5",
+      "topic": "de toekomst van werk in 2027: hoe AI organisaties en carrières hertekent.",
+      "audience": "kandidaten en werkgevers",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-24T13:56:17Z",
+      "article_url": "https://www.randstad.be/over-ons/nieuws/toekomst-werk-2027-hoe-ai-organisaties-carrieres-hertekent/",
+      "ai_analysis": {
+        "samenvatting": "Randstad verwacht dat AI in 2027 functies en werkmodellen verder verandert. Volgens het artikel kiest 63% van de werkgevers eerst voor flexibel talent om tekorten aan AI-vaardigheden op te vangen.",
+        "betekenis": "Dit wijst voor Go4Jobs op een mogelijke rol bij klanten die specifiek AI-vaardigheden nodig hebben. Het artikel onderbouwt geen algemene groei van flexwerk in productie of logistiek.",
+        "marketingactie": "Maak een korte LinkedIn-post voor kmo-klanten met de vraag welke AI-vaardigheden ze willen aanwerven, flexibel inhuren of intern ontwikkelen.",
+        "kanttekening": "Controleer de herkomst en toepasbaarheid van het genoemde percentage voor Vlaamse kmo’s; het artikel beschrijft een verwachting voor 2027."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 52,
+        "motivatie": "AI en flexibel talent kunnen relevant zijn voor kmo-klanten, maar de link met productie en logistiek is beperkt en het percentage vraagt Vlaamse toetsing.",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte vraag aan kmo-klanten over AI-vaardigheden past bij LinkedIn; formuleer het percentage voorzichtig of laat het weg."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1176,9 +1142,10 @@
     "live-sector-25b556280b5f1": "2026-12-22T14:05:13Z",
     "live-sector-00cdbef4029cf": "2026-12-22T14:05:13Z",
     "live-sector-c1850b7366868": "2026-12-23T13:51:57Z",
-    "live-sector-778baed1a0325": "2026-12-23T13:51:57Z"
+    "live-sector-778baed1a0325": "2026-12-23T13:51:57Z",
+    "live-concurrent-8453705fd1de3": "2026-12-24T13:56:17Z"
   },
-  "new_count": 2,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
