@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:08:43Z",
+  "updated_at": "2026-12-27T13:21:54Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -114,40 +114,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "meta",
         "platformreden": "Een visuele post kan lokale kandidaten wijzen op de gratis beurs en de genoemde logistieke vacatures."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-12bacf779ab70",
-      "category": "sector",
-      "kind": "Arbeidsmarkt",
-      "date": "17/11/2026",
-      "sort": 20261117,
-      "source": "VDAB",
-      "title": "Acht enthousiaste werkzoekenden kiezen voor het bartenderberoep in Antwerpen",
-      "summary": "Nieuw artikel gevonden bij VDAB. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZENRTUp2MkJRbHdHR2w4NlBHUDFSRWROVXJqOWstUTVRaXZYX21tanVDNUlSWEs5ZkRva0plNkZSeWhLd0pacm9JVmlxM2JHQVV1Y19WYnYyVEc4d01HLVpnSEtmdXdjbDZKR29VRmxGa1V6SGpaaWhhYkwyQ3dOLUxNc1lPVlFxSTdvcGx4MFJkQlBnVnBwejRSVGVWMmxrdDI5aVpabDZpaXBnNERRbk4zTQ?oc=5",
-      "topic": "Acht enthousiaste werkzoekenden kiezen voor het bartenderberoep in Antwerpen",
-      "audience": "kandidaten en werkgevers",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-11-19T07:33:45Z",
-      "article_url": "https://www.vdab.be/nieuws-voor-de-pers/antwerpen/acht-enthousiaste-werkzoekenden-kiezen-voor-het-bartenderberoep",
-      "ai_analysis": {
-        "samenvatting": "Acht werkzoekenden volgden in Antwerpen een zesweekse bartenderopleiding van Learning for Life. Na afloop starten ze drie weken stage in een horecazaak.",
-        "betekenis": "De opleiding combineert vakvaardigheden met klantencontact en werkplekleren. Het artikel gaat over horeca en biedt geen directe aanleiding voor Go4Jobs’ focus op productie, logistiek en lokale kmo’s.",
-        "marketingactie": "Geen directe actie: de opleiding en stages richten zich specifiek op werkzoekenden en werkgevers in de horeca.",
-        "kanttekening": "Het artikel vermeldt geen resultaten na de stage, zoals hoeveel cursisten daarna werk vinden."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 12,
-        "motivatie": "De opleiding biedt concrete informatie over werkplekleren, maar richt zich specifiek op horeca. Er is weinig aansluiting bij Go4Jobs’ doelgroepen en geen informatie over resultaten",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "Geen zinvolle Go4Jobs-invalshoek zonder directe link met productie, logistiek of lokale kmo’s."
       },
       "content_score_version": 2
     },
@@ -1066,6 +1032,40 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "Een korte vraag aan kmo-klanten over AI-vaardigheden past bij LinkedIn; formuleer het percentage voorzichtig of laat het weg."
+      },
+      "content_score_version": 2
+    },
+    {
+      "id": "live-sector-328b2f1568a1d",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "23/12/2026",
+      "sort": 20261223,
+      "source": "Statbel",
+      "title": "Loonmassa - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ld0k5cHZoT2pCa2dmM25leTJUcEZWZFpTUEFFdGpQSmFtelRJSjM4dlFUVWE5NzdxUk0zTTBKZWhZdGphZkd2NE9FM2NFSlZKdk9vZ2tMZWc1LTNHX25UU0NLTklHSnNQc2Q1Y1N4TXRvNl8xV0NVblhMOA?oc=5",
+      "topic": "Loonmassa - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-11-21T07:25:13Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/loonmassa",
+      "ai_analysis": {
+        "samenvatting": "De seizoensgecorrigeerde loonmassa-index in de industrie bedraagt 122,8 in het derde kwartaal van 2026. Dat is 1,6% meer dan in hetzelfde kwartaal van 2025; de cijfers zijn voorlopig.",
+        "betekenis": "Dit cijfer gaat over de totale vergoeding aan werknemers op de loonlijst in de industrie. Het toont op zichzelf geen verandering in loon per werknemer of in het aantal werknemers.",
+        "marketingactie": "Deel een korte LinkedIn-post met de stijging van 1,6% in de industriële loonmassa en vermeld duidelijk dat het om een voorlopige index gaat, niet om loon per werknemer.",
+        "kanttekening": "Controleer de definitieve cijfers zodra die beschikbaar zijn; de publicatie verschijnt volgens de tekst drie maanden na de referentieperiode."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 53,
+        "motivatie": "De industriële loonmassa stijgt volgens voorlopige cijfers met 1,6%, wat een beperkte marktindicator biedt voor werkgevers. De relevantie voor kandidaten en kmo’s is matig: het cij",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "Een korte marktupdate past bij LinkedIn; benadruk dat de voorlopige index geen loonstijging per werknemer aantoont."
       },
       "content_score_version": 2
     }
