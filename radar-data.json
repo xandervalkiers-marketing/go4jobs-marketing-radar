@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:44:03Z",
+  "updated_at": "2026-12-29T15:03:20Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -318,40 +318,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "De vergelijking tussen industrie en bouw is bruikbaar voor een korte marktupdate aan werkgevers, mits de voorlopige status duidelijk wordt vermeld."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-50c5c582cd982",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "18/11/2026",
-      "sort": 20261118,
-      "source": "Statbel",
-      "title": "Productie in de bouwnijverheid - statbel.fgov.be",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkxiMVNTSHY5TDJsa2R2NmhCWVFyaWVvdDhGTVlEam1obVExSlZpTDJKT2txUWdjU0dLaVlOUWMxUk9ZbzVTNlV1bFYzOXZmcGZ6ckpDdEQ5MS0yblZSWkFXdGRIZkMxa1VlZndwUzRJSmxWVmpra1lXN3Z2V193Ujg2b0V5TFNkUjMzNFlzeWhEYXBDckxQNmp3?oc=5",
-      "topic": "Productie in de bouwnijverheid - statbel.fgov.be",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-12-01T08:42:08Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/productie-de-bouwnijverheid",
-      "ai_analysis": {
-        "samenvatting": "De seizoensgezuiverde productie-index in de bouwnijverheid daalde in september 2026 met 0,6% tegenover augustus. De werkdaggezuiverde index steeg 0,5% tegenover september 2025; de cijfers zijn voorlopig.",
-        "betekenis": "De cijfers gaan over productie in de bouwnijverheid, niet over vacatures of personeelsvraag. Ze tonen daarom geen directe wervingsbehoefte aan voor Go4Jobs.",
-        "marketingactie": "Geen directe actie: het artikel bevat geen concreet aanknopingspunt voor Go4Jobs’ focus op productie, logistiek en lokale kmo’s.",
-        "kanttekening": "Controleer of de voorlopige septembercijfers worden herzien; de huidige waarden zijn nog niet definitief."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 14,
-        "motivatie": "Bouwnijverheid raakt slechts zijdelings aan de doelgroep. De beperkte productie-indexcijfers zijn voorlopig en zeggen niets over vacatures of personeelsvraag, waardoor er weinig br",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "De voorlopige cijfers tonen geen concrete link met vacatures, personeelsvraag of Go4Jobs’ focus op productie en logistiek."
       },
       "content_score_version": 2
     },
@@ -1068,6 +1034,40 @@
         "platformreden": "Een korte marktupdate past bij LinkedIn; benadruk dat de voorlopige index geen loonstijging per werknemer aantoont."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-72735466c6d3b",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "23/12/2026",
+      "sort": 20261223,
+      "source": "Statbel",
+      "title": "Gewerkte uren - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOekFOODZHTFZZckZucnhRSTdUWmNwcTJYQklmeVdiRExLRWwweHUtdUdyXzZ2MncxTUJyNU9Tb1VlV19haFpaQzFRWTg2ZTVwTXlMZzlrYnZYR1FyOEVtWTZhUXI2MUpDM1ZwTXZ0cTAzRHBuZXh6MGNCRGpRTnd2SA?oc=5",
+      "topic": "Gewerkte uren - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-29T15:03:20Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/werk/gewerkte-uren",
+      "ai_analysis": {
+        "samenvatting": "In het derde kwartaal van 2026 bedroeg de index van betaalde uren in de industrie 98,2, 1,1% lager dan een jaar eerder. De cijfers zijn voorlopig; betaalde uren omvatten ook vergoede uren die niet gewerkt zijn.",
+        "betekenis": "De daling is een concreet signaal over betaalde uren in de industrie, maar toont op zichzelf niet aan dat de vraag naar uitzendkrachten afneemt.",
+        "marketingactie": "Stuur industriële klanten een korte check-in en vraag of de daling van 1,1% aanleiding geeft om hun personeels- of shiftplanning te bespreken.",
+        "kanttekening": "Controleer of de voorlopige cijfers intussen herzien zijn en houd rekening met vergoede uren die niet werkelijk gewerkt zijn."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 68,
+        "motivatie": "Relevant voor industriële werkgevers en productieplanning. De daling van 1,1% biedt een concreet gesprekshaakje, maar is voorlopig en zegt op zichzelf niets over de vraag naar uitz",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "De voorlopige industriële urenindex kan werkgevers en HR uitnodigen om personeels- en shiftplanning te bespreken."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1143,9 +1143,10 @@
     "live-sector-00cdbef4029cf": "2026-12-22T14:05:13Z",
     "live-sector-c1850b7366868": "2026-12-23T13:51:57Z",
     "live-sector-778baed1a0325": "2026-12-23T13:51:57Z",
-    "live-concurrent-8453705fd1de3": "2026-12-24T13:56:17Z"
+    "live-concurrent-8453705fd1de3": "2026-12-24T13:56:17Z",
+    "live-sector-72735466c6d3b": "2026-12-29T15:03:20Z"
   },
-  "new_count": 0,
+  "new_count": 1,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
