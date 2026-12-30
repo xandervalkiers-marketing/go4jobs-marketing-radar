@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:03:20Z",
+  "updated_at": "2026-12-30T14:22:47Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -318,40 +318,6 @@
         "basis": "geanalyseerde brontekst",
         "platform": "linkedin",
         "platformreden": "De vergelijking tussen industrie en bouw is bruikbaar voor een korte marktupdate aan werkgevers, mits de voorlopige status duidelijk wordt vermeld."
-      },
-      "content_score_version": 2
-    },
-    {
-      "id": "live-sector-17eb36a8afc0b",
-      "category": "sector",
-      "kind": "Werk & economie",
-      "date": "18/11/2026",
-      "sort": 20261118,
-      "source": "Statbel",
-      "title": "Productie in de bouwnijverheid - Statbel",
-      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
-      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkxiMVNTSHY5TDJsa2R2NmhCWVFyaWVvdDhGTVlEam1obVExSlZpTDJKT2txUWdjU0dLaVlOUWMxUk9ZbzVTNlV1bFYzOXZmcGZ6ckpDdEQ5MS0yblZSWkFXdGRIZkMxa1VlZndwUzRJSmxWVmpra1lXN3Z2V193Ujg2b0V5TFNkUjMzNFlzeWhEYXBDckxQNmp3?oc=5",
-      "topic": "Productie in de bouwnijverheid - Statbel",
-      "audience": "werkgevers en kandidaten",
-      "priority": "Te beoordelen",
-      "verification": "Automatisch gevonden · inhoud nog nakijken",
-      "first_seen": "2026-12-02T08:43:41Z",
-      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/productie-de-bouwnijverheid",
-      "ai_analysis": {
-        "samenvatting": "De seizoensgezuiverde productie-index in de bouwnijverheid daalde in september 2026 met 0,6% tegenover augustus. De werkdaggezuiverde index steeg met 0,5% tegenover september 2025; de cijfers zijn voorlopig.",
-        "betekenis": "De cijfers tonen een gemengd verloop van de bouwproductie, maar zeggen niets rechtstreeks over vacatures of uitzendvraag. Ze bieden daarom geen stevige basis voor een Go4Jobs-campagne.",
-        "marketingactie": "Geen directe actie: de productie-index meet activiteit op basis van gewerkte uren en bevat geen informatie over personeelsvraag.",
-        "kanttekening": "Controleer de definitieve cijfers; de resultaten voor september en de twee voorgaande maanden zijn voorlopig."
-      },
-      "ai_version": 2,
-      "ai_status": "geanalyseerd",
-      "content_score": {
-        "score": 30,
-        "motivatie": "De cijfers geven een actueel maar gemengd beeld van de bouwproductie. Ze zeggen niets rechtstreeks over vacatures of uitzendvraag, waardoor een onderscheidende Go4Jobs-invalshoek o",
-        "basis": "geanalyseerde brontekst",
-        "platform": "geen",
-        "platformreden": "De voorlopige productie-index biedt geen stevige basis voor nuttige kandidaten- of werkgeverscontent."
       },
       "content_score_version": 2
     },
@@ -1068,6 +1034,40 @@
         "platformreden": "De voorlopige industriële urenindex kan werkgevers en HR uitnodigen om personeels- en shiftplanning te bespreken."
       },
       "content_score_version": 2
+    },
+    {
+      "id": "live-sector-7050d578ee5de",
+      "category": "sector",
+      "kind": "Werk & economie",
+      "date": "14/12/2026",
+      "sort": 20261214,
+      "source": "Statbel",
+      "title": "Productie in de industrie - statbel.fgov.be",
+      "summary": "Nieuw artikel gevonden bij Statbel. De inhoud is nog niet redactioneel gecontroleerd; open de bron voor details.",
+      "impact": "Inhoudelijke analyse volgt zodra de bron toegankelijk is.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlRaYmJha2N1amRKU3FJU1ptY2czYk5rVTM1RFl3Q2NVbXRLT3QxWGFSd1F4bWkxMWJISjEzQ2s5LU5ka2NCak1KdGNQMFRkSHZGdFJfRWlPMkRscnZwZTM5NUdkUTREZ0ZTZmhGRWdRMVQxTkFSQ3VtYm5NNXdpT3RoTkJDLUhWcmYtd1ktb19hUVk?oc=5",
+      "topic": "Productie in de industrie - statbel.fgov.be",
+      "audience": "werkgevers en kandidaten",
+      "priority": "Te beoordelen",
+      "verification": "Automatisch gevonden · inhoud nog nakijken",
+      "first_seen": "2026-12-30T14:22:47Z",
+      "article_url": "https://statbel.fgov.be/nl/themas/conjunctuurindicatoren/productie/productie-de-industrie",
+      "ai_analysis": {
+        "samenvatting": "De seizoensgezuiverde industriële productie-index daalde in oktober 2026 met 9,5% tegenover september. De werkdaggezuiverde index lag 6,8% lager dan in oktober 2025; de cijfers zijn voorlopig.",
+        "betekenis": "De cijfers wijzen op een daling van de industriële productie, maar zeggen op zichzelf niets over de vraag naar uitzendkrachten. Ze kunnen wel aanleiding zijn om bij industriële klanten te peilen naar hun personeelsplanning.",
+        "marketingactie": "Bezorg industriële klanten een korte update met de daling van 9,5% en vraag of die invloed heeft op hun personeelsplanning; vermeld duidelijk dat de cijfers voorlopig zijn.",
+        "kanttekening": "Controleer de definitieve oktoberresultaten bij Statbel. De index meet productievolume, niet de personeelsvraag."
+      },
+      "ai_version": 2,
+      "ai_status": "geanalyseerd",
+      "content_score": {
+        "score": 66,
+        "motivatie": "Relevant voor Go4Jobs’ industriële klanten en actueel, met een concrete invalshoek rond personeelsplanning. De index meet echter productie, niet de vraag naar uitzendkrachten; de c",
+        "basis": "geanalyseerde brontekst",
+        "platform": "linkedin",
+        "platformreden": "LinkedIn past bij een korte marktupdate voor industriële werkgevers, met de nuance dat productie-indexcijfers geen personeelsvraag meten."
+      },
+      "content_score_version": 2
     }
   ],
   "first_seen_ids": {
@@ -1144,7 +1144,8 @@
     "live-sector-c1850b7366868": "2026-12-23T13:51:57Z",
     "live-sector-778baed1a0325": "2026-12-23T13:51:57Z",
     "live-concurrent-8453705fd1de3": "2026-12-24T13:56:17Z",
-    "live-sector-72735466c6d3b": "2026-12-29T15:03:20Z"
+    "live-sector-72735466c6d3b": "2026-12-29T15:03:20Z",
+    "live-sector-7050d578ee5de": "2026-12-30T14:22:47Z"
   },
   "new_count": 1,
   "content_score_backfill_ran": true,
