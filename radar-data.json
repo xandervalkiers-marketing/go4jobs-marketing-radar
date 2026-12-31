@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:22:47Z",
+  "updated_at": "2026-12-31T14:35:21Z",
   "update_mode": "automatische bronontdekking (niet inhoudelijk geverifieerd)",
   "sources_ok": 3,
   "baseline": {
@@ -1147,7 +1147,7 @@
     "live-sector-72735466c6d3b": "2026-12-29T15:03:20Z",
     "live-sector-7050d578ee5de": "2026-12-30T14:22:47Z"
   },
-  "new_count": 1,
+  "new_count": 0,
   "content_score_backfill_ran": true,
   "platform_backfill_ran": true
 }
